@@ -86,6 +86,7 @@ _Location:_ CMPE Lounge
      * _Personal space will be created on wiki._
 
 9. Alican Şafak Özdek
+     * _Meeting Coordinator for next week._
      * _Research about Git version control system will be made._
      * _Favorite Git repos will be determined and introduced briefly._
      * _Personal space will be created on wiki._
