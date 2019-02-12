@@ -34,6 +34,9 @@ _Location:_ CMPE Lounge
 
 ***
 ## Tasks
+
+**Note:** Deadline of all tasks is _15/02/2019_
+
 1. Seyfi Kutay Kılıç
      * _Tags for the issues will be determined._
      * _Research about Git version control system will be made._
