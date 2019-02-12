@@ -1,10 +1,9 @@
 ## Meeting Details
-***
 _Time:_ 12/02/2019 - 17.00
+
 _Location:_ CMPE Lounge
 ***
 ## Attendees
-***
 * Seyfi Kutay Kılıç
 * Muhammed Emir Gökdemir
 * Esra Yılmaz
