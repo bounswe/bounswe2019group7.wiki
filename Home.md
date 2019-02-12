@@ -2,4 +2,4 @@
 
 ### **Meeting Notes**
 
-[Meeting #1 (12/02/2019)](https://github.com/bounswe/bounswe2019group7.wiki.git)
+[Meeting #1 (12/02/2019)](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
