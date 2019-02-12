@@ -35,6 +35,7 @@ _Location:_ CMPE Lounge
 ***
 ## Tasks
 1. Seyfi Kutay Kılıç
+     * _Tags for the issues will be determined._
      * _Research about Git version control system will be made._
      * _Favorite Git repos will be determined and introduced briefly._
      * _Personal space will be created on wiki._
@@ -46,16 +47,19 @@ _Location:_ CMPE Lounge
      * _Personal space will be created on wiki._
 
 3. Esra Yılmaz
+     * _Tags for the issues will be determined._
      * _Research about Git version control system will be made._
      * _Favorite Git repos will be determined and introduced briefly._
      * _Personal space will be created on wiki._
 
 4. Merve İlik
+     * _Tags for the issues will be determined._
      * _Research about Git version control system will be made._
      * _Favorite Git repos will be determined and introduced briefly._
      * _Personal space will be created on wiki._
 
 5. Alperen Bağ
+     * _Meeting report will be posted on GitHub._
      * _Research about Git version control system will be made._
      * _Favorite Git repos will be determined and introduced briefly._
      * _Personal space will be created on wiki._
@@ -67,11 +71,13 @@ _Location:_ CMPE Lounge
      * _Personal space will be created on wiki._
 
 7. Nazım Berke Metin
+     * _Tags for the issues will be determined._
      * _Research about Git version control system will be made._
      * _Favorite Git repos will be determined and introduced briefly._
      * _Personal space will be created on wiki._
 
 8. Kemal Duru
+     * _Tags for the issues will be determined._
      * _Research about Git version control system will be made._
      * _Favorite Git repos will be determined and introduced briefly._
      * _Personal space will be created on wiki._
