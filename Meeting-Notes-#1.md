@@ -35,69 +35,68 @@ _Location:_ CMPE Lounge
 ***
 ## Tasks
 
-**Note:** Deadline of all tasks is _15/02/2019_
+**Note:** Deadline for all tasks is _15/02/2019_
 
-1. Seyfi Kutay Kılıç
-     * _Tags for the issues will be determined._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+1. **Tags for the issues will be determined.**
+    * Seyfi Kutay Kılıç
+    * Esra Yılmaz
+    * Merve İlik
+    * Nazım Berke Metin
+    * Kemal Duru
 
-2. Muhammed Emir Gökdemir
-     * _README file will be edited._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+2. **README file will be edited.**
+    * Muhammed Emir Gökdemir
 
-3. Esra Yılmaz
-     * _Tags for the issues will be determined._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+3. **Meeting report will be posted on GitHub.**
+    * Alperen Bağ
 
-4. Merve İlik
-     * _Tags for the issues will be determined._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+4. **Slack page will be created.**
+    * Alihan Çelikcan
 
-5. Alperen Bağ
-     * _Meeting report will be posted on GitHub._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+5. **Research about Wiki pages will be made.**
+    * Alican Şafak Özdek
 
-6. Alihan Çelikcan
-     * _Slack page will be created._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+6. **Meeting Coordinator for next week.**
+    * Alican Şafak Özdek
 
-7. Nazım Berke Metin
-     * _Tags for the issues will be determined._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+7. **Action issues will be created. These action issues include tasks assigned to members.**
+    * Ahmet Emir Kocaağa
 
-8. Kemal Duru
-     * _Tags for the issues will be determined._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+8. **Research about Git version control system will be made.**
+    * Seyfi Kutay Kılıç
+    * Muhammed Emir Gökdemir
+    * Esra Yılmaz
+    * Merve İlik
+    * Alperen Bağ
+    * Alihan Çelikcan
+    * Nazım Berke Metin
+    * Kemal Duru
+    * Alican Şafak Özdek
+    * Utku Alhan
+    * Ahmet Emir Kocaağa
 
-9. Alican Şafak Özdek
-     * _Meeting Coordinator for next week._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+9. **Favorite Git repos will be determined and introduced briefly.**
+    * Seyfi Kutay Kılıç
+    * Muhammed Emir Gökdemir
+    * Esra Yılmaz
+    * Merve İlik
+    * Alperen Bağ
+    * Alihan Çelikcan
+    * Nazım Berke Metin
+    * Kemal Duru
+    * Alican Şafak Özdek
+    * Utku Alhan
+    * Ahmet Emir Kocaağa
 
-10. Utku Alhan
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
-
-11. Ahmet Emir Kocaağa
-     * _Action issues will be created. These action issues include tasks assigned to members._
-     * _Research about Git version control system will be made._
-     * _Favorite Git repos will be determined and introduced briefly._
-     * _Personal space will be created on wiki._
+10. **Personal space will be created on wiki.**
+    * Seyfi Kutay Kılıç
+    * Muhammed Emir Gökdemir
+    * Esra Yılmaz
+    * Merve İlik
+    * Alperen Bağ
+    * Alihan Çelikcan
+    * Nazım Berke Metin
+    * Kemal Duru
+    * Alican Şafak Özdek
+    * Utku Alhan
+    * Ahmet Emir Kocaağa
