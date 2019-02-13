@@ -1,6 +1,6 @@
 # Emir's Wiki
 I'm Emir Gökdemir. I was an Electrical & Electronics at Boğaziçi University student until the beginning of this year. I changed my department to Computer Engineering in also Boğaziçi University . I am a senior now. I will graduate the next year first semester.
-## Interests
+## Little About Me
 * Video Games
 * Console Games
 * Ski
@@ -12,4 +12,7 @@ I'm Emir Gökdemir. I was an Electrical & Electronics at Boğaziçi University s
 * Machine Learning
 * Strategy improving for bad case
 
+## Comunication
 e-mail: emir.gokdemir@boun.edu.tr
+
+[linkedin](https://www.linkedin.com/in/emir-g%C3%B6kdemir-177991160/)
