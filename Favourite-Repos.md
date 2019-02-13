@@ -1,6 +1,3 @@
-## About GitHub
-
-***
 
 ## **Our Favorite Repos**
 ### **Pandas** (https://github.com/pandas-dev/pandas)
