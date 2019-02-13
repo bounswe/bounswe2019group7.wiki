@@ -8,3 +8,13 @@ Pandas is a very powerful data analysis tool for Python.
 
 _Alperen Bağ_
 ***
+### **Tensorflow** (https://github.com/tensorflow/tensorflow)
+An open source machine learning framework for everyone.
+* Really big project with more than 1800 contributors.
+* Has wide range of issue tags to classify issues in a better way.
+* Has very nice branching model
+* Great release reports
+
+_Alican Şafak Özdek_
+***
+
