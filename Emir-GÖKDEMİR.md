@@ -12,3 +12,4 @@ I'm Emir Gökdemir. I was an Electrical & Electronics at Boğaziçi University s
 * Machine Learning
 * Strategy improving for bad case
 
+e-mail: emir.gokdemir@boun.edu.tr
