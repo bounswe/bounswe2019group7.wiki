@@ -38,7 +38,7 @@ _Seyfi Kutay Kılıç_
 ***
 ## **HackerRank_solutions** (https://github.com/RodneyShag/HackerRank_solutions)
 Big part of HackerRank's java problems' solutions. 
-* HackerRank is one of the biggest evaluation platform for computer engineerings. And solutions don't share officially, and one of the greatest solver is Rodney Shag.
+* HackerRank is one of the biggest evaluation platform for computer engineers. And solutions don't share officially, and one of the greatest solver is Rodney Shag.
 * Thanks to HackerRank, we can try to solve some algorithm problems. And when we can't solve, thanks to solvings, we can learn new methods or new way.
 * He collects the solution of a big part of HackerRank problems at this repo, so there is no need to research the solution too much time.
 
