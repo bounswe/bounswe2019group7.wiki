@@ -1,4 +1,4 @@
-#Emir's Wiki 
+# Emir's Wiki 
 I'm Emir Gökdemir. I was an Electrical & Electronics at Boğaziçi University student until the beginning of this year. I changed my department to Computer Engineering in also Boğaziçi University . I am a senior now. I will graduate the next year first semester.
 ## Little About Me
 * Video Games
