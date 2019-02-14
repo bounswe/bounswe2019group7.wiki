@@ -25,3 +25,14 @@ freeCodeCamp is a great repository for improving coding skills for free.
 
 _Ahmet Emir Kocaaga_
 ***
+
+### **OpenCV** (https://github.com/opencv/opencv)
+Open Source Computer Vision Library.
+* A great computer vision library that users can handle problems such as object tracking, face recognition, clustering, filtering.
+* Has a well-organized wiki which includes detailed documents and meeting notes categorized with respect to years.
+* Has some coding style guides for the contributors.
+* Really easy to use.
+
+_Seyfi Kutay Kılıç_
+
+***
