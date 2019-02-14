@@ -3,11 +3,11 @@
 ### Meeting Notes
 * [Meeting#1 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
 ### Group Members
+*   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Emir-Kocaa%C4%9Fa)
 *   [Alihan Çelikcan](https://github.com/bounswe/bounswe2019group7/wiki/Alihan-%C3%87elikcan)
 *   [Alperen Bağ](https://github.com/bounswe/bounswe2019group7/wiki/Alperen-Ba%C4%9F)
 *   [Berke Metin](https://github.com/bounswe/bounswe2019group7/wiki/Berke-Metin)
 *   [Emir Gökdemir](https://github.com/bounswe/bounswe2019group7/wiki/Emir-G%C3%B6kdemir)
-*   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Emir-Kocaa%C4%9Fa)
 *   [Esra Yılmaz](https://github.com/bounswe/bounswe2019group7/wiki/Esra-Y%C4%B1lmaz)
 *   [Kemal Duru](https://github.com/bounswe/bounswe2019group7/wiki/Kemal-Duru)
 *   [Kutay Kılıç](https://github.com/bounswe/bounswe2019group7/wiki/Kutay-K%C4%B1l%C4%B1%C3%A7)
