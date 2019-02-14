@@ -17,4 +17,11 @@ An open source machine learning framework for everyone.
 
 _Alican Şafak Özdek_
 ***
+### **freeCodeCamp** (https://github.com/freeCodeCamp/freeCodeCamp)
+freeCodeCamp is a great repository for improving coding skills for free.
+* Aims to "help millions of busy adults transition into tech".
+* Has thousands of interactive coding challenges.
+* Offers free coding certifications such as Responsive Web Design or JavaScript Algorithms and Data Structures Certification.
 
+_Ahmet Emir Kocaaga_
+***
