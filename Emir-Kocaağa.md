@@ -1,1 +1,2 @@
-personal space
+# Hi! I am a Computer Engineering student at Bogazici University.
+
