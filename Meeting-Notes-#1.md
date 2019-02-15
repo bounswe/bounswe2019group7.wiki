@@ -14,7 +14,6 @@ _Location:_ CMPE Lounge
 * Nazım Berke Metin
 * Kemal Duru
 * Alican Şafak Özdek
-* Utku Alhan
 * Ahmet Emir Kocaağa
 
 ***
