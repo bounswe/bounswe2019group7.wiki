@@ -1,6 +1,6 @@
 
 ## **Our Favorite Repos**
-### **Pandas** (https://github.com/pandas-dev/pandas)
+### [Pandas](https://github.com/pandas-dev/pandas) 
 Pandas is a very powerful data analysis tool for Python.
 * The wiki page contains important information for those who want to contribute to the project.
 * It has various issue tags, and the developer team use the tags very effectively.
@@ -8,7 +8,7 @@ Pandas is a very powerful data analysis tool for Python.
 
 _Alperen Bağ_
 ***
-### **Tensorflow** (https://github.com/tensorflow/tensorflow)
+### [Tensorflow](https://github.com/tensorflow/tensorflow)
 An open source machine learning framework for everyone.
 * Really big project with more than 1800 contributors.
 * Has wide range of issue tags to classify issues in a better way.
@@ -17,7 +17,7 @@ An open source machine learning framework for everyone.
 
 _Alican Şafak Özdek_
 ***
-### **freeCodeCamp** (https://github.com/freeCodeCamp/freeCodeCamp)
+### [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 freeCodeCamp is a great repository for improving coding skills for free.
 * Aims to "help millions of busy adults transition into tech".
 * Has thousands of interactive coding challenges.
@@ -26,7 +26,7 @@ freeCodeCamp is a great repository for improving coding skills for free.
 _Ahmet Emir Kocaaga_
 ***
 
-### **OpenCV** (https://github.com/opencv/opencv)
+### [OpenCV](https://github.com/opencv/opencv)
 Open Source Computer Vision Library.
 * A great computer vision library that users can handle problems such as object tracking, face recognition, clustering, filtering.
 * Has a well-organized wiki which includes detailed documents and meeting notes categorized with respect to years.
@@ -36,10 +36,20 @@ Open Source Computer Vision Library.
 _Seyfi Kutay Kılıç_
 
 ***
-### **HackerRank_solutions** (https://github.com/RodneyShag/HackerRank_solutions)
+### [HackerRank_solutions](https://github.com/RodneyShag/HackerRank_solutions)
 Big part of HackerRank's java problems' solutions. 
 * HackerRank is one of the biggest evaluation platform for computer engineers. And solutions don't share officially, and one of the greatest solver is Rodney Shag.
 * Thanks to HackerRank, we can try to solve some algorithm problems. And when we can't solve, thanks to solvings, we can learn new methods or new way.
 * He collects the solution of a big part of HackerRank problems at this repo, so there is no need to research the solution too much time.
 
 _M.Emir Gökdemir_
+
+***
+### [Front-End Interview Handbook](https://github.com/yangshun/front-end-interview-handbook)
+A resource to guide front-end developers in preparing for interviews.
+* README has many other references for interviews.
+* It is an open source repo.
+* Answers to questions has several references. So, one can examine the answers in more detail.
+
+_Merve İlik_
+
