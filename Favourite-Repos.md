@@ -53,6 +53,7 @@ A resource to guide front-end developers in preparing for interviews.
 
 _Merve İlik_
 
+***
 ### [DEAP](https://github.com/DEAP/deap) 
 DEAP is Distributed Evolutionary Algorithms in Python. DEAP is a novel evolutionary computation framework for rapid prototyping and testing of ideas.
 * README is very simple and has an example and fields of application of this algorithm.
