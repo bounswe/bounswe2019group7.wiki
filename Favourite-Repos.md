@@ -62,3 +62,10 @@ DEAP is Distributed Evolutionary Algorithms in Python. DEAP is a novel evolution
 _Esra Yılmaz_
 ***
 
+### [Angular](https://github.com/angular)
+A TypeScript/JavaScript framework for developing client-side web applications for mobile and desktop devices.
+* Issues has neatly done tags/labels, categorized by types (ranging from how much effort it would take to fix the issue to how severe it is)
+* It encourages users to contribute and has a great guide for those who want to help.
+* 800+ contributors (plus from the old AngularJS version: 1800+) that provide help with issues and pull requests.
+
+_Alihan Çelikcan_
