@@ -69,3 +69,12 @@ A TypeScript/JavaScript framework for developing client-side web applications fo
 * 800+ contributors (plus from the old AngularJS version: 1800+) that provide help with issues and pull requests.
 
 _Alihan Çelikcan_
+***
+
+### [bounswe2018group6](https://github.com/bounswe/bounswe2018group6)
+Cultidate - Social Platform for Cultural Activities
+
+* Very nicely organized communication plan.
+* Overall great example for CMPE352 project.
+
+_Alican Şafak ÖZDEK_
