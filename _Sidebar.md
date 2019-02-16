@@ -1,6 +1,5 @@
-* [Home](https://github.com/bounswe/bounswe2019group7/wiki)
-* [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
-* [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
+:house: [__Home__](https://github.com/bounswe/bounswe2019group7/wiki) 
+#
 ### Group Members
 *   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
 *   [Alican Şafak Özdek](https://github.com/bounswe/bounswe2019group7/wiki/Alican-%C5%9Eafak-%C3%96zdek)
@@ -13,10 +12,15 @@
 *   [Kutay Kılıç](https://github.com/bounswe/bounswe2019group7/wiki/Kutay-K%C4%B1l%C4%B1%C3%A7)
 *   [Merve İlik](https://github.com/bounswe/bounswe2019group7/wiki/Merve-%C4%B0lik)
 *   [Utku Alhan](https://github.com/bounswe/bounswe2019group7/wiki/Utku-Alhan)
-
-### Research
+#
+### :mag: Research
 * [Favourite Repos](https://github.com/bounswe/bounswe2019group7/wiki/Favourite-Repos)
+#
 ### Meeting Notes
 * [Meeting#1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
+
+#
+* [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
+* [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
 
 
