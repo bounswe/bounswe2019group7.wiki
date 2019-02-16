@@ -79,7 +79,9 @@ Cultidate - Social Platform for Cultural Activities
 
 _Alican Şafak ÖZDEK_
 
-[awesome-python](https://github.com/vinta/awesome-python)
+### [awesome-python](https://github.com/vinta/awesome-python)
 A curated list of awesome Python frameworks, libraries, software and resources
 * A systematic categorization of many different libraries of Python that are used in various application areas ranging from video manipulation to Data Visualization.
 * Brief explanation of installation and given documentation of specific libraries.
+
+_Kemal Duru_
