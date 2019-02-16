@@ -78,6 +78,7 @@ Cultidate - Social Platform for Cultural Activities
 * Overall great example for CMPE352 project.
 
 _Alican Şafak ÖZDEK_
+***
 
 ### [awesome-python](https://github.com/vinta/awesome-python)
 A curated list of awesome Python frameworks, libraries, software and resources
