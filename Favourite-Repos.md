@@ -77,7 +77,7 @@ Cultidate - Social Platform for Cultural Activities
 * Very nicely organized communication plan.
 * Overall great example for CMPE352 project.
 
-_Alican Şafak ÖZDEK_
+_Alican Şafak Özdek_
 ***
 
 ### [awesome-python](https://github.com/vinta/awesome-python)
