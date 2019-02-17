@@ -86,3 +86,12 @@ A curated list of awesome Python frameworks, libraries, software and resources
 * Brief explanation of installation and given documentation of specific libraries.
 
 _Kemal Duru_
+***
+
+### [Audio Reactive LED Strip](https://github.com/scottlawsonbc/audio-reactive-led-strip)
+Real-time LED strip music visualization using Python and the ESP8266 or Raspberry Pi.
+* Readme is very easy and understandable.
+* Great step by step guide for installations and hardware connections with pictures.
+
+_Nazım Berke Metin_
+***
