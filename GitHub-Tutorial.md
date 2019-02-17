@@ -1,6 +1,15 @@
 ### What is Git?
 Git is a version control system. It is used for tracking changes in source code during software development and enables coordination between software developers. 
 
+### What is Version Control System?
+A version control system tracks the history of changes as people and teams collaborate on projects together. It records changes to a file or set of files over time so that developers can recall specific versions later. Developers can review project history to find out:
+* Which changes were made?
+* Who made the changes?
+* When were the changes made?
+* Why were changes needed?
+
+![webp net-resizeimage](https://user-images.githubusercontent.com/39107499/52919314-3863c000-3312-11e9-9e68-b3308610912f.png)
+
 ### Why is Git useful?
 * If developers accidentally delete or change their code, using git can help them to get it back.
 * Git lets developers share and exchange code with other developers easily.
@@ -40,3 +49,4 @@ Git is a version control system. It is used for tracking changes in source code 
 4. https://www.edureka.co/blog/git-commands-with-example/#git%20init
 5. https://help.github.com/articles/github-glossary/
 6. https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf
+7. https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
