@@ -13,6 +13,8 @@ Git is a version control system. It is used for tracking changes in source code 
 ***Fork:*** A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. <br>
 ***Pull requests:*** Pull requests let you tell others about changes you've pushed to a GitHub repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. <br>
 ***Merge:*** Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. 
+***Pull:*** Pull refers to when you are fetching in changes and merging them. 
+
 
 ### Some Common Git Commands
 
