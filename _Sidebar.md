@@ -15,12 +15,13 @@
 #
 ### :mag: Research
 * [Favourite Repos](https://github.com/bounswe/bounswe2019group7/wiki/Favourite-Repos)
+* [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
 #
 ### Meeting Notes
 * [Meeting#1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
 
 #
 * [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
-* [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
+
 
 
