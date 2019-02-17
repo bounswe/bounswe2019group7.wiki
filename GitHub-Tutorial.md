@@ -14,9 +14,10 @@ Git is a version control system. It is used for tracking changes in source code 
 ***Pull requests:*** Pull requests let you tell others about changes you've pushed to a GitHub repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. <br>
 ***Merge:*** Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. <br>
 ***Pull:*** Pull refers to when you are fetching in changes and merging them. <br>
-***Branch:*** A branch is a parallel version of a repository. It is contained within the repository, but does not affect the primary or master branch allowing you to work freely without disrupting the "live" version. When you've made the changes you want to make, you can merge your branch back into the master branch to publish your changes.
-***Commit:*** A commit, or "revision", is an individual change to a file (or set of files).
-***Fetch:*** Fetching refers to getting the latest changes from an online repository without merging them in.
+***Branch:*** A branch is a parallel version of a repository. It is contained within the repository, but does not affect the primary or master branch allowing you to work freely without disrupting the "live" version. When you've made the changes you want to make, you can merge your branch back into the master branch to publish your changes. <br>
+***Commit:*** A commit, or "revision", is an individual change to a file (or set of files). <br>
+***Fetch:*** Fetching refers to getting the latest changes from an online repository without merging them in. <br>
+***Status and Status Check:*** A status is a type of status check on GitHub. Status checks are external processes, such as continuous integration builds, which run for each commit you make in a repository.
 
 
 ### Some Common Git Commands
