@@ -1,7 +1,7 @@
 ### What is Git?
 Git is a version control system. It is used for tracking changes in source code during software development and enables coordination between software developers. 
 
-### Git Terms: 
+### GitHub Terms: 
 ***Watch:*** GitHub has always made it easy to "watch" a project, which means you're notified whenever there are any updates. <br>
 ***Stars:*** Stars are a new way to keep track of repositories that you find interesting. When you star a project you can keep track of it, but you won't be notified of every change. <br>
 ***Fork:*** A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. <br>
