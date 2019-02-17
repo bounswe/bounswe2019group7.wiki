@@ -10,3 +10,4 @@ Git is a version control system. It is used for tracking changes in source code 
 ### Resources:
 1. http://blog.robertelder.org/what-is-git/
 2. https://guides.github.com/introduction/git-handbook/
+3. https://danielkummer.github.io/git-flow-cheatsheet/
