@@ -13,7 +13,20 @@ Git is a version control system. It is used for tracking changes in source code 
 * Git lets everybody track recent changes in a software project.
 * Git lets developers backup their code easily to a remote server.
 
+### Some Common Git Commands
+
+* **git init [repo name]** = This command creates new repo.
+* **git clone [url]** = This command clones a repo from an URL into a local directory.
+* **git add [filename]** = This command adds a file to the staging area.
+* **git commit -m "[message]"** = This command records changes to the local repository.
+* **git pull** = This command get the changes from the remote repo and update the local repo.
+* **git status** = This command prints the files that can be committed.
+* **git merge** [branch] = This command merges the specified branch into current branch.
+* **git push** = This command sends changes of master branch to remote repo.
+
+
 ### Resources:
 1. http://blog.robertelder.org/what-is-git/
 2. https://guides.github.com/introduction/git-handbook/
 3. https://danielkummer.github.io/git-flow-cheatsheet/
+4. https://www.edureka.co/blog/git-commands-with-example/#git%20init
