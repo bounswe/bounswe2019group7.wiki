@@ -12,8 +12,11 @@ Git is a version control system. It is used for tracking changes in source code 
 ***Stars:*** Stars are a new way to keep track of repositories that you find interesting. When you star a project you can keep track of it, but you won't be notified of every change. <br>
 ***Fork:*** A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. <br>
 ***Pull requests:*** Pull requests let you tell others about changes you've pushed to a GitHub repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. <br>
-***Merge:*** Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. 
-***Pull:*** Pull refers to when you are fetching in changes and merging them. 
+***Merge:*** Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. <br>
+***Pull:*** Pull refers to when you are fetching in changes and merging them. <br>
+***Branch:*** A branch is a parallel version of a repository. It is contained within the repository, but does not affect the primary or master branch allowing you to work freely without disrupting the "live" version. When you've made the changes you want to make, you can merge your branch back into the master branch to publish your changes.
+***Commit:*** A commit, or "revision", is an individual change to a file (or set of files).
+***Fetch:*** Fetching refers to getting the latest changes from an online repository without merging them in.
 
 
 ### Some Common Git Commands
