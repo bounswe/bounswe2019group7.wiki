@@ -1,19 +1,18 @@
 ### What is Git?
 Git is a version control system. It is used for tracking changes in source code during software development and enables coordination between software developers. 
 
+### Why is Git useful?
+* If developers accidentally delete or change their code, using git can help them to get it back.
+* Git lets developers share and exchange code with other developers easily.
+* Git lets everybody track recent changes in a software project.
+* Git lets developers backup their code easily to a remote server.
+
 ### GitHub Terms: 
 ***Watch:*** GitHub has always made it easy to "watch" a project, which means you're notified whenever there are any updates. <br>
 ***Stars:*** Stars are a new way to keep track of repositories that you find interesting. When you star a project you can keep track of it, but you won't be notified of every change. <br>
 ***Fork:*** A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. <br>
 ***Pull requests:*** Pull requests let you tell others about changes you've pushed to a GitHub repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. <br>
 ***Merge:*** Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. 
-
-
-### Why is Git useful?
-* If developers accidentally delete or change their code, using git can help them to get it back.
-* Git lets developers share and exchange code with other developers easily.
-* Git lets everybody track recent changes in a software project.
-* Git lets developers backup their code easily to a remote server.
 
 ### Some Common Git Commands
 
