@@ -5,7 +5,9 @@ Git is a version control system. It is used for tracking changes in source code 
 ***Watch:*** GitHub has always made it easy to "watch" a project, which means you're notified whenever there are any updates. <br>
 ***Stars:*** Stars are a new way to keep track of repositories that you find interesting. When you star a project you can keep track of it, but you won't be notified of every change. <br>
 ***Fork:*** A fork is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. <br>
-***Pull requests:*** Pull requests let you tell others about changes you've pushed to a GitHub repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary.
+***Pull requests:*** Pull requests let you tell others about changes you've pushed to a GitHub repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary. <br>
+***Merge:*** Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. 
+
 
 ### Why is Git useful?
 * If developers accidentally delete or change their code, using git can help them to get it back.
@@ -31,3 +33,5 @@ Git is a version control system. It is used for tracking changes in source code 
 2. https://guides.github.com/introduction/git-handbook/
 3. https://danielkummer.github.io/git-flow-cheatsheet/
 4. https://www.edureka.co/blog/git-commands-with-example/#git%20init
+5. https://help.github.com/articles/github-glossary/
+6. https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf
