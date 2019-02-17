@@ -24,6 +24,7 @@ Git is a version control system. It is used for tracking changes in source code 
 * **git merge** [branch] = This command merges the specified branch into current branch.
 * **git push** = This command sends changes of master branch to remote repo.
 
+![](https://user-images.githubusercontent.com/35741925/52917473-07c55b80-32fd-11e9-933b-dabfac3dff2d.png)
 
 ### Resources:
 1. http://blog.robertelder.org/what-is-git/
