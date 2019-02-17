@@ -11,7 +11,7 @@
 *   [Kemal Duru](https://github.com/bounswe/bounswe2019group7/wiki/Kemal-Duru)
 *   [Kutay Kılıç](https://github.com/bounswe/bounswe2019group7/wiki/Kutay-K%C4%B1l%C4%B1%C3%A7)
 *   [Merve İlik](https://github.com/bounswe/bounswe2019group7/wiki/Merve-%C4%B0lik)
-*   [Utku Alhan](https://github.com/bounswe/bounswe2019group7/wiki/Utku-Alhan)
+
 
 ### Meeting Notes
 
