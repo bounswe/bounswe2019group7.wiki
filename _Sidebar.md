@@ -1,4 +1,5 @@
 :house: [__Home__](https://github.com/bounswe/bounswe2019group7/wiki) 
+* [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
 #
 ### Group Members
 *   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
@@ -20,8 +21,8 @@
 ### Meeting Notes
 * [Meeting#1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
 
-### Communication Plan
-* [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
+# 
+
 
 
 
