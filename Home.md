@@ -17,6 +17,7 @@
 * [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
 #
 ### Meeting Notes
+* [Meeting#2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
 * [Meeting#1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
 
 # 
