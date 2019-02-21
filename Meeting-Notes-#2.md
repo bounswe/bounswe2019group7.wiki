@@ -25,6 +25,23 @@ _Location:_ CMPE Lounge
 5. Task assignments 
 
 ## Discussed Topics
+1. Evaluation of last week's tasks.
+2. Examination of project description, clarification of unclear points.
+3. Examination of current week's assignment, clarification of unclear points.
+4. Discussion on "How to divide the assignment into smaller tasks" 
+5. Discussion on alternative meeting date, label colors and deadlines.
+6. Task assignments.
+
+## Decisions Taken
+1. If a task wanted by more than one person, it will be decided by rock-paper-scissors.
+2. Issue deadlines will be written at the bottom of each issue.
+3. Design of meeting notes will be changed.
+4. Issues will be provided by moderator of each week.
+5. Weekly meeting will be postponed if there would not be more than 7 people attending.
+6. Alternative dates for weekly meeting in priority order:
+   * Tuesday 17:00
+   * Tuesday 19:00
+   * Wednesday 19:00
 
 ***
 ## Tasks
