@@ -37,7 +37,7 @@ _Location:_ CMPE Lounge
 2. Issue deadlines will be written at the bottom of each issue.
 3. Design of meeting notes will be changed.
 4. Issues will be provided by moderator of each week.
-5. Weekly meeting will be postponed if there would not be more than 7 people attending.
+5. Weekly meeting will be postponed if there would be less than 7 people attending.
 6. Alternative dates for weekly meeting in priority order:
    * Tuesday 17:00
    * Tuesday 19:00
