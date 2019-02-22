@@ -38,7 +38,8 @@ _Location:_ CMPE Lounge
 3. Design of meeting notes will be changed.
 4. Issues will be provided by moderator of each week.
 5. Weekly meeting will be postponed if there would be less than 7 people attending.
-6. Alternative dates for weekly meeting in priority order:
+6. Ahmet Emir Kocaağa will be moderator for next meeting.
+7. Alternative dates for weekly meeting in priority order:
    * Tuesday 17:00
    * Tuesday 19:00
    * Wednesday 19:00
@@ -52,3 +53,5 @@ _Location:_ CMPE Lounge
 | 3 | Current week's meeting notes will be uploaded to wiki | Alican Şafak Özdek | 22.02.2019 @ 23:59 |
 | 4 | Deciding subgroups of functional requirements and assigning each subgroup to a person | Seyfi Kutay Kılıç | 21.02.2019 @ 23.59 | 
 | 5 | Deciding subgroups of non-functional requirements and assigning each subgroup to a person | Merve İlik | 21.02.2019 @ 23.59 |  
+| 6 | Research about W3C Web Annotation Data Model and W3C Web Annotation Protocol will be made | Kemal Duru | 25.02.2019 @ 09:00 |
+| 7 | Research about effort system for evaluating tasks will be made | Kemal Duru | 25.02.2019 @ 09:00 |  
