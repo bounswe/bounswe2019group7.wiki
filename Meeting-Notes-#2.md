@@ -45,4 +45,10 @@ _Location:_ CMPE Lounge
 
 ***
 ## Tasks
-
+| Task No| Task | Person | Deadline | 
+| :---: | :---: | :---: | :---: | 
+| 1 | Label colors will be reorganized | Esra Yılmaz | 21.02.2019 @ 09:00 |
+| 2 | Last week's report will be modified | Nazım Berke Metin | 25.02.2019 @ 09:00 | 
+| 3 | Current week's meeting notes will be uploaded to wiki | Alican Şafak Özdek | 22.02.2019 @ 23:59 |
+| 4 | Deciding subgroups of functional requirements and assigning each subgroup to a person | Seyfi Kutay Kılıç | 21.02.2019 @ 23.59 | 
+| 5 | Deciding subgroups of non-functional requirements and assigning each subgroup to a person | Merve İlik | 21.02.2019 @ 23.59 |  
