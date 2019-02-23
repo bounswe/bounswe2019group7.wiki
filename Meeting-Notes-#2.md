@@ -54,4 +54,4 @@ _Location:_ CMPE Lounge
 | 4 | Deciding subgroups of functional requirements and assigning each subgroup to a person | Seyfi Kutay Kılıç | 21.02.2019 @ 23.59 | 
 | 5 | Deciding subgroups of non-functional requirements and assigning each subgroup to a person | Merve İlik | 21.02.2019 @ 23.59 |  
 | 6 | Research about W3C Web Annotation Data Model and W3C Web Annotation Protocol will be made | Kemal Duru | 25.02.2019 @ 09:00 |
-| 7 | Research about effort system for evaluating tasks will be made | Alihan Çelikhan | 25.02.2019 @ 09:00 |  
+| 7 | Research about effort system for evaluating tasks will be made | Alihan Çelikcan | 25.02.2019 @ 09:00 |  
