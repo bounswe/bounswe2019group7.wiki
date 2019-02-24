@@ -19,9 +19,9 @@ An annotation in a digital content is a Web Resource. Typcically, it is a direct
 
 **Simple Use Cases of Web Annotation Data Model**
 
-**Example 1 : ** Simple Annotation Model
+**Example 1: ** Simple Annotation Model
 
-**Annotation : **
+**Annotation:**
 
 
 
