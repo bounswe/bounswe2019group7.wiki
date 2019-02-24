@@ -75,6 +75,12 @@ The specification of the model provides a specific JSON format for ease of creat
   }
 }
 ```
+# Resources
+1. https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
+2. https://www.w3.org/TR/annotation-model/
+3. https://devopedia.org/web-annotation
+4. https://www.youtube.com/watch?v=m2cJNDs7y2Y
+5. https://www.w3.org/TR/annotation-protocol/
 
 
 
