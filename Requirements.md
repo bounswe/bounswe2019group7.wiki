@@ -9,6 +9,7 @@
 * **Profile:** The page which contains user informations.
 * **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
 * **Recommendation System:** It recommends articles or trading equipment to the users based on their histories.
+* **Semantic Search:** It tries to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
 * **Traders Platform:**  Lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. 
 * **Trading Equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, cryptocurrencies etc.
 * **Trading Users:**  A person who is registered and addition to basic user trading users should be able to invest in any
@@ -83,7 +84,6 @@ trading equipment.
 ## 1.7. Searching
    1.7.1 The application shall support location-based search.<br> 
    1.7.2 The application shall allow semantic search.<br> 
-   1.7.2.1 Try to find semantically similar users and trading equipment based on the context information provided in the semantic tags.<br> 
    1.7.3 Searching process shall consider all the information available in user profiles and trading equipment.<br> 
 
 ## 1.8. Trading Equipment
