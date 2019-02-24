@@ -75,11 +75,8 @@ trading equipment.
    1.4.2. Basic users and trading users shall be able to comment about articles.<br>
 ## 1.5. Notifications
    1.5.1 The system shall notify users in accordance with alerts.<br>
-   1.5.2 What is the type of the notification? OS notification on android? Browser notification in frontend? Or just notification in the application?<br>
-   1.5.3 Users shall activate/deactivate notifications?<br>
-   1.5.4 Is it possible to set more than one alerts for a trading equipment?<br>
 ## 1.6. Predictions
-   1.6.1 Each trading equipment shall include the prediction for future?.<br> 
+   1.6.1 Each trading equipment shall be available for the prediction.<br> 
 
 ## 1.7. Searching
    1.7.1 The application shall support location-based search.<br> 
@@ -87,18 +84,18 @@ trading equipment.
    1.7.3 Searching process shall consider all the information available in user profiles and trading equipment.<br> 
 
 ## 1.8. Trading Equipment
-   1.8.1 The trading equipment available on the site is trade indices?, stocks?, ETFs?, commodities?, currencies?, funds?, bonds?, and cryptocurrencies?. <br>
+   1.8.1 The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. <br>
    1.8.2 Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.<br>
 
 ## 1.9. Recommendation System
 ### 1.9.1 Recommended People
-   1.9.1.1 What are the evaluation objects of recommendations, which are the main evaluators? Followed people, the           person’s more reading article’s author, generally more reading article’s author or the most successful users?<br>
-   1.9.1.2 How does recommendation suggestion algorithm run? <br>
+   1.9.1.1 The system shall be able to recommend people to follow.<br>
+
 ### 1.9.2 Recommended Articles
-   1.9.2.1 What are the evaluation objects of recommendations, which are the main evaluators? Followed people’s article, articles which are the same trading equipment as the person’s more reading articles’, generally more read articles or the most successful users’ article?<br>
-   1.9.2.2 How does recommendation suggestion algorithm run? <br>
+   1.9.2.1 The system shall be able to recommend articles to read.<br>
+   
 ### 1.9.3 Recommended Trading Equipment
-   1.9.3.1 Does it exist a trading equipment recommendation system, like the most evaluated trading equipment of week or month?<br>
+   1.9.3.1 The system shall be able to recommend trading equipments to follow.<br>
 ## 1.10. Events
    1.10.1. Events shall have different significance levels.<br>
    1.10.2.  Basic users and trading users shall be able to filter events by considering their significance level and country base.<br>
@@ -109,7 +106,7 @@ trading equipment.
    1.12.1 Users shall be able to follow other users<br>
    1.12.2 Users shall be able to follow a trading equipment.<br>
    1.12.3 A private user profile shall be seen only by it’s followers.<br>
-   1.12.4 The followers and followed users of a profile shall be in that profile? <br>
+   1.12.4 The followers and followed users of a profile shall be in that profile. <br>
 ## 1.13. Database 
    1.13.1 System shall store user information in database.<br>
    1.13.2 System shall store trade equipments in database.<br>
