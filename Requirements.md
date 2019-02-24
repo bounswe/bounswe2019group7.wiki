@@ -81,8 +81,11 @@ trading equipment.
    1.6.1 Each trading equipment shall include the prediction for future?.<br> 
 
 ## 1.7. Searching
-   ......
-   ......
+   1.7.1 The application shall support location-based search.<br> 
+   1.7.2 The application shall allow semantic search.<br> 
+   1.7.2.1 Try to find semantically similar users and trading equipment based on the context information provided in the semantic tags.<br> 
+   1.7.3 Searching process shall consider all the information available in user profiles and trading equipment.<br> 
+
 ## 1.8. Trading Equipment
    1.8.1 The trading equipment available on the site is trade indices?, stocks?, ETFs?, commodities?, currencies?, funds?, bonds?, and cryptocurrencies?. <br>
    1.8.2 Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.<br>
@@ -92,8 +95,8 @@ trading equipment.
    1.9.1.1 What are the evaluation objects of recommendations, which are the main evaluators? Followed people, the           person’s more reading article’s author, generally more reading article’s author or the most successful users?<br>
    1.9.1.2 How does recommendation suggestion algorithm run? <br>
 ### 1.9.2 Recommended Articles
-   1.9.1.1 What are the evaluation objects of recommendations, which are the main evaluators? Followed people’s article, articles which are the same trading equipment as the person’s more reading articles’, generally more read articles or the most successful users’ article?<br>
-   1.9.1.2 How does recommendation suggestion algorithm run? <br>
+   1.9.2.1 What are the evaluation objects of recommendations, which are the main evaluators? Followed people’s article, articles which are the same trading equipment as the person’s more reading articles’, generally more read articles or the most successful users’ article?<br>
+   1.9.2.2 How does recommendation suggestion algorithm run? <br>
 ### 1.9.3 Recommended Trading Equipment
    1.9.3.1 Does it exist a trading equipment recommendation system, like the most evaluated trading equipment of week or month?<br>
 ## 1.10. Events
