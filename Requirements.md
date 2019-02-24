@@ -71,7 +71,7 @@ trading equipment.
 ## 1.3. Sharing Ideas
    1.3.1 Basic users and trading users (registered users) shall be able to share ideas as an article.<br>
 ## 1.4. Comments
-   1.4.1. Basic users and trading users shall be able to comment about trading equipments.
+   1.4.1. Basic users and trading users shall be able to comment about trading equipments.<br>
    1.4.2. Basic users and trading users shall be able to comment about articles.<br>
 ## 1.5. Notifications
    1.5.1 The system shall notify users in accordance with alerts.<br>
