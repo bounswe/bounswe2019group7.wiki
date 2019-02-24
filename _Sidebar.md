@@ -23,9 +23,8 @@
 * [Meeting#1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
 
 # 
-* [Requirements]
-* [Questions to the Customers]
+* [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
+* [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
 * [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
-
 
 
