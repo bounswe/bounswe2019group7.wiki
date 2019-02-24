@@ -17,6 +17,7 @@
 ### :mag: Research
 * [Favourite Repos](https://github.com/bounswe/bounswe2019group7/wiki/Favourite-Repos)
 * [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
+* [W3C Web Annotation Protocol/Data Model](https://github.com/bounswe/bounswe2019group7/wiki/W3C-Web-Annotation-Protocol-and-Data-Model)
 #
 ### Meeting Notes
 * [Meeting#2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
