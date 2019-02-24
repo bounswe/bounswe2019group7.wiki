@@ -2,7 +2,8 @@
 
 Annotation is a way to create associations between distinct pieces of information. Annotations are generally used to convey information about a resource or associations between resources. In traditional sense, it is a common practice among readers to highlight important sections of a text or to write comments in the margins of a book. These kind of annotations allows readers to express their opinions. In the context of the Web, a simple example of such an annotation would include a comment or a tag on a single web page, image or a blog post about a news article.
 
-![](https://www.google.com/search?q=web+annotation&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiw3JO2itXgAhUOMd8KHfQWD5kQ_AUIDygC&biw=1526&bih=695#imgrc=Tlza0jTkdBvVcM:)
+![](https://daks2k3a4ib2z.cloudfront.net/583347ca8f6c7ee058111b55/583347ca8f6c7ee058112496_Annotator-commenting-JS.png)
+
 
 **About W3C Web Annotation Protocol**
 
@@ -14,7 +15,7 @@ The Web Annotation Protocol gives a structured way of the transport mechanisms f
 Objective of the Web Annotation Data Model is to bring a general form to annotations in consistent with Web Annotation Protocol so that they can be interoperable. This model offers a data model, vocabulary, specification to organize and share annotations across different hardware and software platforms. 
 An annotation in a digital content is a Web Resource. Typcically, it is a directed graph that creates associations among resources. Annotation has a Body field, which is a descriptive resource about the target and a single Target that the Body is somehow related to. Also annotation can have other properties such as motivation when annotating a target, creator,creation time of annotation etc.
 
-![](https://www.google.com/search?biw=1526&bih=695&tbm=isch&sa=1&ei=Ze1yXPb1O4e55gLOh66ABg&q=web+annotation+data+model&oq=web+annotation+data+model&gs_l=img.3..35i39l2.132077.133571..133768...0.0..0.267.1939.2-8......1....1..gws-wiz-img.......0i30j0i24.JqqmQW-7uaQ#imgrc=2huPHkYj0pvAvM:)
+![](https://w3c.github.io/web-annotation/serialization-html-note/images/intro_model.png)
 
 **Simple Use Cases of Web Annotation Data Model**
 Example 1 : Basic Annotation Model
