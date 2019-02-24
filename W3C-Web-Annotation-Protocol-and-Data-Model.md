@@ -19,9 +19,17 @@ An annotation in a digital content is a Web Resource. Typcically, it is a direct
 
 **Simple Use Cases of Web Annotation Data Model**
 
-**Example 1: ** Simple Annotation Model
+**Example** **1:** Simple Annotation Model
 
 **Annotation:**
+
+`{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno1",
+  "type": "Annotation",
+  "body": "http://example.org/post1",
+  "target": "http://example.com/page1"
+}`
 
 
 
