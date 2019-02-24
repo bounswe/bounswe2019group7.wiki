@@ -1,4 +1,5 @@
 **What is Annotation**
+
 Annotation is a way to create associations between distinct pieces of information. Annotations are generally used to convey information about a resource or associations between resources. In traditional sense, it is a common practice among readers to highlight important sections of a text or to write comments in the margins of a book. These kind of annotations allows readers to express their opinions. In the context of the Web, a simple example of such an annotation would include a comment or a tag on a single web page, image or a blog post about a news article.
 
 ![](https://www.google.com/search?q=web+annotation&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiw3JO2itXgAhUOMd8KHfQWD5kQ_AUIDygC&biw=1526&bih=695#imgrc=Tlza0jTkdBvVcM:)
