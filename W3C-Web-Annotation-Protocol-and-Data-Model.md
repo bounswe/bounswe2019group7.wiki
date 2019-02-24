@@ -19,57 +19,92 @@ An annotation in a digital content is a Web Resource. Typcically, it is a direct
 
 **Simple Use Cases of Web Annotation Data Model**
 
-**Example 1 : ** Basic Annotation Model
-**Annotation : **
+Example 1 : Basic Annotation Model
+Annotation :
+`{
 
-`{`
- 
- `"@context": "http://www.w3.org/ns/anno.jsonld",`
-  `"id": "http://example.org/anno1",`
-  `"type": "Annotation",`
-  `"body": "http://example.org/post1",`
-  `"target": "http://example.com/page1"`
-`}`
+  "@context": "http://www.w3.org/ns/anno.jsonld",
 
-**Example 1 : ** Mehmet wants to comment about a car picture that he found on internet
-**Annotation : ** 
+  "id": "http://example.org/anno1",
 
-`{`
-`  "@context": "http://www.w3.org/ns/anno.jsonld",`
-  `"id": "http://example.org/anno1",`
-  `"type": "Annotation",`
-  `“motivation”: “Commenting”,`
-  `“creator” :{`
-      `“id”: http://example.com/users/147 ,`
-      `“type”: “Person”,`
-      `“name”: “Mehmet” ,`
-      `“nickname” : “Mehmet123456” ,`
-`},`
-` “created”: “2019-02-24T21:00:00Z”`
-  `"body":{`
-    `“value”: “I love this car. “,`
-    ` “type”: “TextualBody”`
-`},`
- `"http://example.com/post1",`
-  `"target": {`
-     `“id”: http://example.com/page1/x86knw4.jpg`
-     `“type”:  “Image`
- ` }`
-`}`
+  "type": "Annotation",
 
-**Example 3 : ** Select a rectangular region of an image
-**Annotation : **
-`"@context": "http://www.w3.org/ns/anno.jsonld",`
-  `"id": "http://example.org/anno4",`
-  `"type": "Annotation",`
-  `"body": "http://example.org/description1",`
-  `"target": {`
-    `"id": "http://example.com/image1#xywh=100,100,300,300",`
-    `"type": "Image",`
-    `"format": "image/jpeg"`
- ` }`
-`}`
+  "body": "http://example.org/post1",
 
+  "target": "http://example.com/page1"
+
+}`
+
+Example 2 : Mehmet wants to comment about a car picture that he found on internet
+Annotation : 
+
+`{
+
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+
+  "id": "http://example.org/anno1",
+
+  "type": "Annotation",
+
+  “motivation”: “Commenting”,
+
+  “creator” :{
+
+      “id”: http://example.com/users/147 ,
+
+      “type”: “Person”,
+
+      “name”: “Mehmet” ,
+
+      “nickname” : “Mehmet123456” ,
+
+},
+
+ “created”: “2019-02-24T21:00:00Z”
+
+  "body":{
+
+     “value”: “I love this car. “,
+
+     “type”: “TextualBody”
+
+},
+
+ "http://example.com/post1",
+
+  "target": {
+
+     “id”: http://example.com/page1/x86knw4.jpg
+
+     “type”:  “Image
+
+  }
+
+}
+`
+Example 3 : Select a rectangular region of an image
+Annotation : 
+
+`"@context": "http://www.w3.org/ns/anno.jsonld",
+
+  "id": "http://example.org/anno4",
+
+  "type": "Annotation",
+
+  "body": "http://example.org/description1",
+
+  "target": {
+
+    "id": "http://example.com/image1#xywh=100,100,300,300",
+
+    "type": "Image",
+
+    "format": "image/jpeg"
+
+  }
+
+}
+`
 
 
 
