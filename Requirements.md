@@ -9,7 +9,6 @@
 * **Profile:** The page which contains user informations.
 * **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
 * **Recommendation System:** It recommends articles or trading equipment to the users based on their histories.
-* **Recommended Trading Equipment:**
 * **Traders Platform:**  Lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. 
 * **Trading Equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, cryptocurrencies etc.
 * **Trading Users:**  A person who is registered and addition to basic user trading users should be able to invest in any
