@@ -12,25 +12,70 @@ The Web Annotation Protocol gives a structured way of the transport mechanisms f
 
 **About W3C Web Annotation Data Model**
 
-Objective of the Web Annotation Data Model is to bring a general form to annotations in consistent with Web Annotation Protocol so that they can be interoperable. This model offers a data model, vocabulary, specification to organize and share annotations across different hardware and software platforms. 
-An annotation in a digital content is a Web Resource. Typcically, it is a directed graph that creates associations among resources. Annotation has a Body field, which is a descriptive resource about the target and a single Target that the Body is somehow related to. Also annotation can have other properties such as motivation when annotating a target, creator,creation time of annotation etc.
+Objective of the Web Annotation Data Model is to bring a general form to annotations in consistent with Web Annotation Protocol so that they can be interoperable. This model offers a data model, vocabulary, specification to organize and share annotations across different hardware and software platforms. An annotation in a digital content is a Web Resource. Typcically, it is a directed graph that creates associations among resources. Annotation has a Body field, which is a descriptive resource about the target and a single Target that the Body is somehow related to. Also annotation can have other properties such as motivation when annotating a target, creator,creation time of annotation etc.
+The specification of the model provides a specific JSON format for ease of creation and consumption of annotations based on the conceptual model that accommodates use cases.
 
 ![](https://w3c.github.io/web-annotation/serialization-html-note/images/intro_model.png)
 
 **Simple Use Cases of Web Annotation Data Model**
 
-**Example** **1:** Simple Annotation Model
+**Example** **1:** A Simple Page Annotation Model
 
 **Annotation:**
 
-`{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
+```
+{
+  **"@context":** "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno1",
   "type": "Annotation",
   "body": "http://example.org/post1",
   "target": "http://example.com/page1"
-}`
+}
+```
 
+**Example** **2:** Mehmet wants to comment about a car picture that he found on internet
+
+**Annotation:**
+
+```
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno1",
+  "type": "Annotation",
+  “motivation”: “Commenting”,
+  “creator” :{
+      “id”: http://example.com/users/147 ,
+      “type”: “Person”,
+      “name”: “Mehmet” ,
+      “nickname” : “Mehmet123456” ,
+},
+ “created”: “2019-02-24T21:00:00Z”
+  "body":{
+     “value”: “I love this car. “,
+     “type”: “TextualBody”
+},
+ "http://example.com/post1",
+  "target": {
+     “id”: http://example.com/page1/x86knw4.jpg
+     “type”:  “Image
+  }
+}
+```
+**Example** **3:** Select a rectangular region of an image
+
+**Annotation:**
+```
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno4",
+  "type": "Annotation",
+  "body": "http://example.org/description1",
+  "target": {
+    "id": "http://example.com/image1#xywh=100,100,300,300",
+    "type": "Image",
+    "format": "image/jpeg"
+  }
+}
+```
 
 
 
