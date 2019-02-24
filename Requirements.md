@@ -1,5 +1,19 @@
 # GLOSSARY 
 
+* **Annotation:** A term refer to documentation and comments that may be found on code logic.
+* **Basic Users:** A person who is registered and able to access the basic functionalities of the platform.
+* **Events:** The section which users can chase economic events with different significance levels.
+* **My Investments:** The section which users be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+* **Prediction Success Rate:** The rate of prediction success which can be seen in the user profile.
+* **Portfolio:** A range of investments held by a user.
+* **Profile:** The page which contains user informations.
+* **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
+* **Recommendation System:** It recommends articles or trading equipment to the users based on their histories.
+* **Recommended Trading Equipment:**
+* **Traders Platform:**  Lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. 
+* **Trading Equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, cryptocurrencies etc.
+* **Trading Users:**  A person who is registered and addition to basic user trading users should be able to invest in any
+trading equipment. 
 
 ***
 
