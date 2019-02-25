@@ -29,6 +29,10 @@ Tasks are compared to other tasks available. They are then sorted or grouped tog
 
 The effort is estimated by playing "planning poker". The Fibonacci sequence is used because of its exponential growth rate (to show how difficult it is to estimate tasks that would require more effort), though it is mostly simplified and rounded to an arbitrary number sequence. The estimated effort by each expert is revealed at the same time to avoid getting affected by the opinions of others. If all values revealed are not the same, highest and lowest estimates explain their reasoning and this process repeats until the values become one.
 
+## Conclusion
+
+Since we do not have much historical data, I believe we should use an expert-based effort estimation method, specifically affinity grouping since we have numerous tasks available at a given time, and then estimate the effort of tasks as groups using the Fibonacci sequence to utilize both methods at once. 
+
 ## Resources
 1. http://www.acqnotes.com/Attachments/GAO%20Cost%20Estimating%20Guide%2009.pdf
 1. https://www.pmi.org/learning/library/agile-project-estimation-techniques-6110
