@@ -27,7 +27,7 @@ Tasks are compared to other tasks available. They are then sorted or grouped tog
 
 #### Planning Poker
 
-The estimated effort is by playing "planning poker". The Fibonacci sequence is used because of its exponential growth rate (to show how difficult it is to estimate tasks that would require more effort), though it is mostly simplified and rounded to an arbitrary number sequence. The estimated effort by each expert is revealed at the same time to avoid getting affected by the opinions of others. If all values revealed are not the same, highest and lowest estimates explain their reasoning and this process repeats until the values become one.
+The effort is estimated by playing "planning poker". The Fibonacci sequence is used because of its exponential growth rate (to show how difficult it is to estimate tasks that would require more effort), though it is mostly simplified and rounded to an arbitrary number sequence. The estimated effort by each expert is revealed at the same time to avoid getting affected by the opinions of others. If all values revealed are not the same, highest and lowest estimates explain their reasoning and this process repeats until the values become one.
 
 ## Resources
 1. http://www.acqnotes.com/Attachments/GAO%20Cost%20Estimating%20Guide%2009.pdf
