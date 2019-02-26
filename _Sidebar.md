@@ -21,12 +21,13 @@
 * [Effort Estimation](https://github.com/bounswe/bounswe2019group7/wiki/Effort-Estimation)
 #
 ### :memo: Meeting Notes
-* [Meeting#2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
-* [Meeting#1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
+* [Meeting #1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
+* [Meeting #2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
+* [Meeting #3 - 26.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting%233---26.02.2019)
+
 
 # 
 * [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
 * [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
 * [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
-
 
