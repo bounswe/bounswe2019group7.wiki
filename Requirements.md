@@ -51,7 +51,7 @@
    * **1.1.2.1.1.)** Basic Users shall provide their name, surname, e-mail address, and location (by specifying it on Google Maps).
    * **1.1.2.1.2.)** Trading Users shall provide their name, surname, e-mail address, location (by specifying it on Google Maps), IBAN and TR Identity Number.
    * **1.1.2.1.3.)** Users should be able to use Google account to retrieve necessary information for signing up.
-   * **1.1.2.1.4.)** All users shall choose a password which has minimum length of 10 character and at least one special character (Example: _, -. +, =,!, @, %, *, &, ”, :, ., or /). 
+   * **1.1.2.1.4.)** All users shall choose a password.(see 2.1.2)
 
 
 **1.1.2.2. Sign In**
@@ -94,7 +94,7 @@
 
 
 ### 1.2.4. Trading Equipment
-   * **1.2.4.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+   * **1.2.4.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. (e.g., Trade Indices: S&P 500 Futures, S&P 500 and Nasdaq 100. Stocks: Deutsche Bank AG, Apple, Turkish Airlines. ETFs: SPDR S&P 500, iShares Russell 2000, United States Oil. Commodities: Gold, Silveri Brent Oil. Currencies: EUR/USD, TRY/EUR, TRY/USD. Funds: Vanguard 500 Index Admiral, PrivatFonds: Kontrolliert, Fidelity Contrafund. Bonds: U.S. 10Y, U.S. 5Y, U.S. 2Y. Cryptocurrencies: BTC/USD, ETH/USD, XRP/USD.)
    * **1.2.4.2.)** Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
 
 
@@ -113,12 +113,11 @@
 
 # 2.NON-FUNCTIONAL REQUIREMENTS
 
-## 2.1. Security
+## 2.1. Security and Privacy
    * **2.1.1.)** E-mails for registration shall be valid and unique for each user.
    * **2.1.2.)** Passwords shall be 8 characters long at least and contain at least one uppercase letter, one lower case letter and a digit.
-   * **2.1.3.)** Passwords shall be stored in an encrypted format in database.
-   * **2.1.4.)** data of the users shall be protected according to Law on the Protection of Personal Data.
-
+   * **2.1.3.)** All passwords shall be encrypted using [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and stored on database.
+   * **2.1.4.)** Data of the users shall be protected according to Law on the Protection of Personal Data.
 
 ## 2.2. Performance
    * **2.2.1.)** Response time for any request shall be 5 seconds at most.
@@ -135,19 +134,11 @@ characters.
 W3C Web Annotation Protocol.
 
 
-
-
-## 2.5. Privacy
-   * **2.5.1.)** User profiles shall be either public or private to the other users. In order to see the contents in a private user profile, one should follow the private user.
-
-
-
-
-## 2.6. Database 
-   * **2.6.1.)** System shall store user information in database.
-   * **2.6.2.)** System shall store trade equipments in database.
-   * **2.6.3.)** System shall store follower relations in database.
-   * **2.6.4.)** System shall store portfolios in database.
-   * **2.6.5.)** System shall store user histories in database.
-   * **2.6.6.)** System shall store user preferences in database.
-   * **2.6.7.)** Information in the database shall be able to be updated.
+## 2.5. Database 
+   * **2.5.1.)** System shall store user information on database.
+   * **2.5.2.)** System shall store trade equipments on database.
+   * **2.5.3.)** System shall store follower relations on database.
+   * **2.5.4.)** System shall store portfolios on database.
+   * **2.5.5.)** System shall store user histories on database.
+   * **2.5.6.)** System shall store user preferences on database.
+   * **2.5.7.)** Information in the database shall be able to be updated.
