@@ -2,11 +2,11 @@
 
 * **Annotation:** A term refer to documentation and comments that may be found on code logic.
 * **Basic Users:** A person who is registered and able to access the basic functionalities of the platform.
-* **Economic Event:** Events having impact on trading equipments. (e.g. Meetings of the Central Bank of the Republic of Turkey or a speech of the president of Federal Reserve Bank of New York.)
+* **Economic Event:** Events having impact on trading equipments. (e.g., Meetings of the Central Bank of the Republic of Turkey or a speech of the president of Federal Reserve Bank of New York.)
 * **My Investments:** The section which users be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
 * **Prediction Success Rate:** The success rate of the predictions made by users on trading equipment's values which can be seen in the user profile.
 * **Portfolio:** A range of investments held by a user.
-* **Profile:** The page which contains user information such as personal information, prediction success rate and portfolios .
+* **Profile:** The page which contains user information such as personal information, prediction success rate and portfolios.
 * **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
 * **Recommendation System:** It recommends articles or trading equipment to the users based on their histories.
 * **Semantic Search:** It tries to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
@@ -23,23 +23,18 @@
 
 
 ### 1.1.1. User Types
+  **1.1.1.1. All Users**
+  *  **1.1.1.1.1.)** All users shall have a “Profit/Loss” section.
+  *  **1.1.1.1.2.)** All users shall have at least one Portfolio.
+  *  **1.1.1.1.3.)** All users shall have an “Events” section.
+  *  **1.1.1.1.4.)** All users shall be able to follow other users.
 
-  **1.1.1.1. Basic Users**
-  *  **1.1.1.1.1.)** Shall have a “Profit/Loss” section.
-  *  **1.1.1.1.2.)** Shall have at least one Portfolio.
-  *  **1.1.1.1.3.)** Shall have an “Events” section.
-  *  **1.1.1.1.4.)** Shall be able to follow other users.
-
-  **1.1.1.2. Trading Users**
-  * **1.1.1.2.1.)** Shall have a “Profit/Loss” section.
-  * **1.1.1.2.2.)** Shall have at least one Portfolio.
-  * **1.1.1.2.3.)** Shall have an “Events” section.
-  * **1.1.1.2.4.)** Shall have a “My Investments” section.
-  * **1.1.1.2.5.)** Shall be able to follow other users.
+  **1.1.1.2. Only Trading Users**
+  * **1.1.1.2.4.)** Trading Users shall have a “My Investments” section.
 
   **1.1.1.3. Guests**
-  * **1.1.1.3.1.)** Shall be able to view the price of a trading equipment.
-  * **1.1.1.3.2.)** Shall be able to read user comments about trading. equipment.
+  * **1.1.1.3.1.)** Guests shall be able to view the price of a trading equipment.
+  * **1.1.1.3.2.)** Guests shall be able to read user comments about trading equipment.
 
 
 
@@ -56,7 +51,7 @@
 
 
 ### 1.1.3. Profile
-   * **1.1.3.1.)** Can be either public or private to other users.
+   * **1.1.3.1.)** Profile can be either public or private to other users.
    * **1.1.3.2.)** In order to see the contents in a private user profile, user should be followed.
    * **1.1.3.3.)** Basic users and trading users’ prediction success rate shall be visible in their profile page.
 	
@@ -68,7 +63,7 @@
    * **1.1.4.4.)**  Basic users and trading users shall be able to follow other users shared portfolio.
 
 ### 1.1.5. Profit/Loss Section
-   * **1.1.5.1.)** Shall be private to user.
+   * **1.1.5.1.)** Profit/Loss section shall be private to user.
    * **1.1.5.2.)** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
    * **1.1.5.3.)** Trading users shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
 
