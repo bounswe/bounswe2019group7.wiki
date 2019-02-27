@@ -22,11 +22,11 @@ trading equipment.
 ## 1.1. Users
 	
 ### 1.1.1. User Types
-**1.1.1.1. Basic Users** <br>
-   1.1.1.1.1. Shall have a “Profit/Loss” section. <br>
-   1.1.1.1.2. Shall have at least one Portfolio. <br>
-   1.1.1.1.3. Shall have an “Events” section.<br>
-   1.1.1.1.4. Shall be able to follow other users.<br>
+  **1.1.1.1. Basic Users** <br>
+     1.1.1.1.1. Shall have a “Profit/Loss” section. <br>
+     1.1.1.1.2. Shall have at least one Portfolio. <br>
+     1.1.1.1.3. Shall have an “Events” section.<br>
+     1.1.1.1.4. Shall be able to follow other users.<br>
 
 **1.1.1.2. Trading Users** <br>
    1.1.1.2.1. Shall have a “Profit/Loss” section.<br>
