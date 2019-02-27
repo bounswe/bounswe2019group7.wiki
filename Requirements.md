@@ -2,18 +2,17 @@
 
 * **Annotation:** A term refer to documentation and comments that may be found on code logic.
 * **Basic Users:** A person who is registered and able to access the basic functionalities of the platform.
-* **Events:** The section which users can chase economic events with different significance levels.
+* **Economic Event:** Events having impact on trading equipments. (e.g. Meetings of the Central Bank of the Republic of Turkey or a speech of the president of Federal Reserve Bank of New York.)
 * **My Investments:** The section which users be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
-* **Prediction Success Rate:** The rate of prediction success which can be seen in the user profile.
+* **Prediction Success Rate:** The success rate of the predictions made by users on trading equipment's values which can be seen in the user profile.
 * **Portfolio:** A range of investments held by a user.
-* **Profile:** The page which contains user informations.
+* **Profile:** The page which contains user information such as personal information, prediction success rate and portfolios .
 * **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
 * **Recommendation System:** It recommends articles or trading equipment to the users based on their histories.
 * **Semantic Search:** It tries to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
 * **Traders Platform:**  Lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. 
 * **Trading Equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, cryptocurrencies etc.
-* **Trading Users:**  A person who is registered and addition to basic user trading users should be able to invest in any
-trading equipment. 
+* **Trading Users (Registered Users):**  A person who is registered and addition to basic user trading users should be able to invest in any trading equipment. 
 
 ***
 
@@ -121,10 +120,11 @@ trading equipment.
 
 
 
-## 1.10. Events
-   * **1.10.1.)** Events shall have different significance levels.
-   * **1.10.2.)**  Basic users and trading users shall be able to filter events by considering their significance level and country base.
-   * **1.10.3.)**  Basic users and trading users shall be able to search events.
+## 1.10. Economic Events
+   * **1.10.1.)** Economic events shall have different significance levels.
+   * **1.10.2.)** Each economic event shall have a numeric result which shows the actual value, the forecast value	and the previous value of the related trading equipment.
+   * **1.10.3.)**  Basic users and trading users shall be able to filter economic events by considering their significance level and country base.
+   * **1.10.4.)**  Basic users and trading users shall be able to search economic events.
 
 
 ## 1.11. Investments
