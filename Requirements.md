@@ -110,17 +110,6 @@
    * **1.2.6.4.)**  Basic users and trading users shall be able to search economic events.
 
 
-### 1.2.7. Database 
-   * **1.2.7.1.)** System shall store user information in database.
-   * **1.2.7.2.)** System shall store trade equipments in database.
-   * **1.2.7.3.)** System shall store follower relations in database.
-   * **1.2.7.4.)** System shall store portfolios in database.
-   * **1.2.7.5.)** System shall store user histories in database.
-   * **1.2.7.6.)** System shall store user preferences in database.
-   * **1.2.7.7.)** Information in the database shall be able to be updated.
-
-
-
 
 # 2.NON-FUNCTIONAL REQUIREMENTS
 
@@ -133,17 +122,32 @@
 
 ## 2.2. Performance
    * **2.2.1.)** Response time for any request shall be 5 seconds at most.
-	
+
 ## 2.3. Availability
    * **2.3.1.)** The application shall have web and mobile (Android) versions.
    * **2.3.2.)** The system shall be compatible with the latest main versions of Google 
 Chrome and Android.
-   * **2.3.3.)** The language of the system shall be English but it should also support Turkish 
-characters at registration information.
+   * **2.3.3.)** The language of the system shall be English but it shall also support Turkish 
+characters.
 
 ## 2.4. Annotations
    * **2.5.1.)** The application shall support  W3C Web Annotation Data Model and follow       
 W3C Web Annotation Protocol.
 
+
+
+
 ## 2.5. Privacy
-   * **2.5.1.)** User profiles shall be either public or private to the other users. In order to see the contents in a private user profile, one should follow the private user.<br>
+   * **2.5.1.)** User profiles shall be either public or private to the other users. In order to see the contents in a private user profile, one should follow the private user.
+
+
+
+
+## 2.6. Database 
+   * **2.6.1.)** System shall store user information in database.
+   * **2.6.2.)** System shall store trade equipments in database.
+   * **2.6.3.)** System shall store follower relations in database.
+   * **2.6.4.)** System shall store portfolios in database.
+   * **2.6.5.)** System shall store user histories in database.
+   * **2.6.6.)** System shall store user preferences in database.
+   * **2.6.7.)** Information in the database shall be able to be updated.
