@@ -22,16 +22,22 @@
 
 ## 1.1. Users
 
-
 ### 1.1.1. User Types
   **1.1.1.1. All Users**
   *  **1.1.1.1.1.)** All users shall have a “Profit/Loss” section.
   *  **1.1.1.1.2.)** All users shall have at least one Portfolio.
   *  **1.1.1.1.3.)** All users shall have an “Events” section.
   *  **1.1.1.1.4.)** All users shall be able to follow other users.
+  *  **1.1.1.1.5.)** All users shall be able to share ideas as an article.
+  *  **1.1.1.1.6.)** All users shall be able to comment about trading equipments and articles.
+  *  **1.1.1.1.7.)** All users shall be able to follow the values related to any trading equipment that is available.
+  *  **1.1.1.1.8.)** The followers of a user and the followed users by that user shall be seen on the profile of that user.
+  *  **1.1.1.1.9.)** A private user profile shall be seen only by it’s followers.
 
   **1.1.1.2. Only Trading Users**
-  * **1.1.1.2.4.)** Trading Users shall have a “My Investments” section.
+  * **1.1.1.2.1.)** Trading Users shall have a “My Investments” section.
+  * **1.1.1.2.2.)** Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+
 
   **1.1.1.3. Guests**
   * **1.1.1.3.1.)** Guests shall be able to view the price of a trading equipment.
@@ -72,77 +78,52 @@
    * **1.1.5.3.)** Trading users shall also be able to use the Profit/Loss Section using the investments that they made in the Traders Platform.
 
 
-x## 1.2. Trading
-   * **1.2.1.)** Trading users shall trade and follow any trading equipment that is available in the action time.
+## 1.2. Notifications
+   * **1.2.1.)** The system shall notify users in accordance with alerts.
 
 
+## 1.3. Predictions
+   * **1.3.1.)** Each trading equipment shall be available for the prediction.
 
-x## 1.3. Sharing Ideas
-   * **1.3.1.)** Basic users and trading users (registered users) shall be able to share ideas as an article.
-
-
-x## 1.4. Comments
-   * **1.4.1.)** Basic users and trading users shall be able to comment about trading equipments.
-   * **1.4.2.)** Basic users and trading users shall be able to comment about articles.
-
-
-## 1.5. Notifications
-   * **1.5.1.)** The system shall notify users in accordance with alerts.
+## 1.4. Searching
+   * **1.4.1.)** The application shall support location-based search 
+   * **1.4.2.)** The application shall allow semantic search.
+   * **1.4.3.)** Searching process shall consider all the information available in user profiles and trading equipment.
 
 
-## 1.6. Predictions
-   * **1.6.1.)** Each trading equipment shall be available for the prediction.
-
-## 1.7. Searching
-   * **1.7.1.)** The application shall support location-based search 
-   * **1.7.2.)** The application shall allow semantic search.
-   * **1.7.3.)** Searching process shall consider all the information available in user profiles and trading equipment.
+## 1.5. Trading Equipment
+   * **1.5.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+   * **1.5.2.)** Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
 
 
-## 1.8. Trading Equipment
-   * **1.8.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
-   * **1.8.2.)** Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
+## 1.6. Recommendation System
 
+### 1.6.1 Recommended People
+   * **1.6.1.1.)** The system shall be able to recommend people to follow.
 
-## 1.9. Recommendation System
-
-### 1.9.1 Recommended People
-   * **1.9.1.1.)** The system shall be able to recommend people to follow.
-
-### 1.9.2 Recommended Articles
-   * **1.9.2.1.)** The system shall be able to recommend articles to read.
+### 1.6.2 Recommended Articles
+   * **1.6.2.1.)** The system shall be able to recommend articles to read.
    
-### 1.9.3 Recommended Trading Equipment
-   * **1.9.3.1.)** The system shall be able to recommend trading equipments to follow.
+### 1.6.3 Recommended Trading Equipment
+   * **1.6.3.1.)** The system shall be able to recommend trading equipments to follow.
 
 
 
-## 1.10. Economic Events
-   * **1.10.1.)** Economic events shall have different significance levels.
-   * **1.10.2.)** Each economic event shall have a numeric result which shows the actual value, the forecast value	and the previous value of the related trading equipment.
-   * **1.10.3.)**  Basic users and trading users shall be able to filter economic events by considering their significance level and country base.
-   * **1.10.4.)**  Basic users and trading users shall be able to search economic events.
+## 1.7. Economic Events
+   * **1.7.1.)** Economic events shall have different significance levels.
+   * **1.7.2.)** Each economic event shall have a numeric result which shows the actual value, the forecast value	and the previous value of the related trading equipment.
+   * **1.7.3.)**  Basic users and trading users shall be able to filter economic events by considering their significance level and country base.
+   * **1.7.4.)**  Basic users and trading users shall be able to search economic events.
 
 
-x## 1.11. Investments
-   * **1.11.1.)** Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
-
-
-x## 1.12. Follower System	
-   * **1.12.1.)** Users shall be able to follow other users.
-   * **1.12.2.)** Users shall be able to follow a trading equipment.
-   * **1.12.3.)** A private user profile shall be seen only by it’s followers.
-   * **1.12.4.)** The followers and followed users of a profile shall be in that profile.
-
-
-## 1.13. Database 
-   * **1.13.1.)** System shall store user information in database.
-   * **1.13.2.)** System shall store trade equipments in database.
-   * **1.13.3.)** System shall store follower relations in database.
-   * **1.13.4.)** System shall store portfolios in database.
-   * **1.13.5.)** System shall store user histories in database.
-   * **1.13.6.)** System shall store user preferences in database.
-   * **1.13.7.)** Information in the database shall be able to be updated.
+## 1.8. Database 
+   * **1.8.1.)** System shall store user information in database.
+   * **1.8.2.)** System shall store trade equipments in database.
+   * **1.8.3.)** System shall store follower relations in database.
+   * **1.8.4.)** System shall store portfolios in database.
+   * **1.8.5.)** System shall store user histories in database.
+   * **1.8.6.)** System shall store user preferences in database.
+   * **1.8.7.)** Information in the database shall be able to be updated.
 
 
 
