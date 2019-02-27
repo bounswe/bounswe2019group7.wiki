@@ -94,7 +94,7 @@
 
 
 ### 1.2.4. Trading Equipment
-   * **1.2.4.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. (e.g., Trade Indices: S&P 500 Futures, S&P 500 and Nasdaq 100. Stocks: Deutsche Bank AG, Apple, Turkish Airlines. ETFs: SPDR S&P 500, iShares Russell 2000, United States Oil. Commodities: Gold, Silveri Brent Oil. Currencies: EUR/USD, TRY/EUR, TRY/USD. Funds: Vanguard 500 Index Admiral, PrivatFonds: Kontrolliert, Fidelity Contrafund. Bonds: U.S. 10Y, U.S. 5Y, U.S. 2Y. Cryptocurrencies: BTC/USD, ETH/USD, XRP/USD.)
+   * **1.2.4.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. (e.g., Trade Indices: S&P 500 Futures, S&P 500 and Nasdaq 100. Stocks: Deutsche Bank AG, Apple, Turkish Airlines. ETFs: SPDR S&P 500, iShares Russell 2000, United States Oil. Commodities: Gold, Silver, Brent Oil. Currencies: EUR/USD, TRY/EUR, TRY/USD. Funds: Vanguard 500 Index Admiral, PrivatFonds: Kontrolliert, Fidelity Contrafund. Bonds: U.S. 10Y, U.S. 5Y, U.S. 2Y. Cryptocurrencies: BTC/USD, ETH/USD, XRP/USD.)
    * **1.2.4.2.)** Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
 
 
