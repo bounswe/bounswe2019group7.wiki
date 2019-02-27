@@ -38,6 +38,7 @@ _Location:_ CMPE Lounge
 3. A reviewing mechanism will be obtained for improving our work.
 4. Project page of GitHub will be used for tracking issues.
 5. Slack will be used more frequently with different channels.
+7. NinjaMock will be used for mockups.
 
 ***
 ## Tasks
