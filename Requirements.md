@@ -8,6 +8,7 @@
 * **Portfolio:** A range of investments held by a user.
 * **Profile:** The page which contains user information such as personal information, prediction success rate and portfolios.
 * **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
+* **Profit/Loss Section:** The section provided by the system for all users to view profit/loss value of their investments.
 * **Recommendation System:** It recommends articles or trading equipment to the users based on their histories.
 * **Semantic Search:** It tries to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
 * **Traders Platform:**  Lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. 
@@ -41,12 +42,15 @@
 ### 1.1.2. Authentication
 		
    **1.1.2.1. Sign Up**
-   * **1.1.2.1.1.)** Basic Users shall provide their name, surname, e-mail address, and location.
-   * **1.1.2.1.2.)** Trading Users shall provide their name, surname, e-mail address, location(by specifying it on Google Maps), IBAN and TR Identity Number.
+   * **1.1.2.1.1.)** Basic Users shall provide their name, surname, e-mail address, and location (by specifying it on Google Maps).
+   * **1.1.2.1.2.)** Trading Users shall provide their name, surname, e-mail address, location (by specifying it on Google Maps), IBAN and TR Identity Number.
    * **1.1.2.1.3.)** Users should be able to use Google account to retrieve necessary information for signing up.
-		
+   * **1.1.2.1.4.)** All users shall choose a password which has minimum length of 10 character and at least one special character (Example: _, -. +, =,!, @, %, *, &, ”, :, ., or /). 
+
+
 **1.1.2.2. Sign In**
-   * **1.1.2.2.1.)** Basic users and trading users should be able to use Google account to retrieve necessary information for signing in.
+   * **1.1.2.2.1.)** All users shall be able to sign in by providing their e-mail and password.
+   * **1.1.2.2.2.)** All users should be able to use Google account to retrieve necessary information for signing in.
 
 
 
@@ -64,22 +68,20 @@
 
 ### 1.1.5. Profit/Loss Section
    * **1.1.5.1.)** Profit/Loss section shall be private to user.
-   * **1.1.5.2.)** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
-   * **1.1.5.3.)** Trading users shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+   * **1.1.5.2.)** All users shall be able to use the Profit/Loss Section by providing the type and the amount of their investment, the exact time at when that investment made by the user and the currency which they eventually want to see the profit/loss value in terms of.
+   * **1.1.5.3.)** Trading users shall also be able to use the Profit/Loss Section using the investments that they made in the Traders Platform.
 
 
-
-
-## 1.2. Trading
+x## 1.2. Trading
    * **1.2.1.)** Trading users shall trade and follow any trading equipment that is available in the action time.
 
 
 
-## 1.3. Sharing Ideas
+x## 1.3. Sharing Ideas
    * **1.3.1.)** Basic users and trading users (registered users) shall be able to share ideas as an article.
 
 
-## 1.4. Comments
+x## 1.4. Comments
    * **1.4.1.)** Basic users and trading users shall be able to comment about trading equipments.
    * **1.4.2.)** Basic users and trading users shall be able to comment about articles.
 
@@ -122,25 +124,25 @@
    * **1.10.4.)**  Basic users and trading users shall be able to search economic events.
 
 
-## 1.11. Investments
+x## 1.11. Investments
    * **1.11.1.)** Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
 
 
-## 1.12. Follower System	
-   * **1.12.1.)** Users shall be able to follow other users<br>
-   * **1.12.2.)** Users shall be able to follow a trading equipment.<br>
-   * **1.12.3.)** A private user profile shall be seen only by it’s followers.<br>
-   * **1.12.4.)** The followers and followed users of a profile shall be in that profile. <br>
+x## 1.12. Follower System	
+   * **1.12.1.)** Users shall be able to follow other users.
+   * **1.12.2.)** Users shall be able to follow a trading equipment.
+   * **1.12.3.)** A private user profile shall be seen only by it’s followers.
+   * **1.12.4.)** The followers and followed users of a profile shall be in that profile.
 
 
 ## 1.13. Database 
-   * **1.13.1.)** System shall store user information in database.<br>
-   * **1.13.2.)** System shall store trade equipments in database.<br>
-   * **1.13.3.)** System shall store follower relations in database.<br>
-   * **1.13.4.)** System shall store portfolios in database.<br>
-   * **1.13.5.)** System shall store user histories in database.<br>
-   * **1.13.6.)** System shall store user preferences in database.<br>
-   * **1.13.7.)** Information in the database shall be able to be updated.<br>
+   * **1.13.1.)** System shall store user information in database.
+   * **1.13.2.)** System shall store trade equipments in database.
+   * **1.13.3.)** System shall store follower relations in database.
+   * **1.13.4.)** System shall store portfolios in database.
+   * **1.13.5.)** System shall store user histories in database.
+   * **1.13.6.)** System shall store user preferences in database.
+   * **1.13.7.)** Information in the database shall be able to be updated.
 
 
 
