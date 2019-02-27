@@ -19,51 +19,62 @@ trading equipment.
 
 # 1.FUNCTIONAL REQUIREMENTS
 
+
 ## 1.1. Users
-	
+
+
 ### 1.1.1. User Types
-  **1.1.1.1. Basic Users** <br>
-     1.1.1.1.1. Shall have a “Profit/Loss” section. <br>
-     1.1.1.1.2. Shall have at least one Portfolio. <br>
-     1.1.1.1.3. Shall have an “Events” section.<br>
-     1.1.1.1.4. Shall be able to follow other users.<br>
 
-**1.1.1.2. Trading Users** <br>
-   1.1.1.2.1. Shall have a “Profit/Loss” section.<br>
-   1.1.1.2.2. Shall have at least one Portfolio.<br>
-   1.1.1.2.3. Shall have an “Events” section.<br>
-   1.1.1.2.4. Shall have a “My Investments” section.<br>
-   1.1.1.2.5. Shall be able to follow other users.<br>
+  **1.1.1.1. Basic Users**
+  *  **1.1.1.1.1.)** Shall have a “Profit/Loss” section.
+  *  **1.1.1.1.2.)** Shall have at least one Portfolio.
+  *  **1.1.1.1.3.)** Shall have an “Events” section.
+  *  **1.1.1.1.4.)** Shall be able to follow other users.
 
-**1.1.1.3. Guests**<br>
-   1.1.1.3.1. Shall be able to view the price of a trading equipment.<br>
-   1.1.1.3.2. Shall be able to read user comments about trading. equipment.<br>
+  **1.1.1.2. Trading Users**
+  * **1.1.1.2.1.)** Shall have a “Profit/Loss” section.
+  * **1.1.1.2.2.)** Shall have at least one Portfolio.
+  * **1.1.1.2.3.)** Shall have an “Events” section.
+  * **1.1.1.2.4.)** Shall have a “My Investments” section.
+  * **1.1.1.2.5.)** Shall be able to follow other users.
+
+  **1.1.1.3. Guests**
+  * **1.1.1.3.1.)** Shall be able to view the price of a trading equipment.
+  * **1.1.1.3.2.)** Shall be able to read user comments about trading. equipment.
+
+
 
 ### 1.1.2. Authentication
 		
-**1.1.2.1. Sign Up** <br>
-   1.1.2.1.1. Basic Users shall provide their name, surname, e-mail address, and location.<br>
-   1.1.2.1.2. Trading Users shall provide their name, surname, e-mail address, location(by specifying it on Google Maps), IBAN and TR Identity Number.<br>
-   1.1.2.1.3. Users should be able to use Google account to retrieve necessary information for signing up.<br>
+   **1.1.2.1. Sign Up**
+   * **1.1.2.1.1.)** Basic Users shall provide their name, surname, e-mail address, and location.
+   * **1.1.2.1.2.)** Trading Users shall provide their name, surname, e-mail address, location(by specifying it on Google Maps), IBAN and TR Identity Number.
+   * **1.1.2.1.3.)** Users should be able to use Google account to retrieve necessary information for signing up.
 		
-**1.1.2.2. Sign In**<br>
-   1.1.2.2.1. Basic users and trading users should be able to use Google account to retrieve necessary information for signing in.<br>
+**1.1.2.2. Sign In**
+   * **1.1.2.2.1.)** Basic users and trading users should be able to use Google account to retrieve necessary information for signing in.
+
+
 
 ### 1.1.3. Profile
-   1.1.3.1. Can be either public or private to other users.<br>
-   1.1.3.2. In order to see the contents in a private user profile, user should be followed.<br>
-   1.1.3.3. Basic users and trading users’ prediction success rate shall be visible in their profile page.<br>
-		
+   * **1.1.3.1.)** Can be either public or private to other users.
+   * **1.1.3.2.)** In order to see the contents in a private user profile, user should be followed.
+   * **1.1.3.3.)** Basic users and trading users’ prediction success rate shall be visible in their profile page.
+	
+	
 ### 1.1.4. Portfolio
-   1.1.4.1.  Basic users and trading users shall be able to rename their portfolio.<br>
-   1.1.4.2.  Basic users and trading users shall be able to add any trading equipment to their portfolio.<br>
-   1.1.4.3.  Basic users and trading users shall be able to share their portfolio in their profile page.<br>
-   1.1.4.4.  Basic users and trading users shall be able to follow other users shared portfolio.<br>
+   * **1.1.4.1.)**  Basic users and trading users shall be able to rename their portfolio.
+   * **1.1.4.2.)**  Basic users and trading users shall be able to add any trading equipment to their portfolio.
+   * **1.1.4.3.)**  Basic users and trading users shall be able to share their portfolio in their profile page.
+   * **1.1.4.4.)**  Basic users and trading users shall be able to follow other users shared portfolio.
 
 ### 1.1.5. Profit/Loss Section
-   1.1.5.1. Shall be private to user.<br>
-   1.1.5.2. Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.<br>
-   1.1.5.3. Trading users shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.<br>
+   * **1.1.5.1.)** Shall be private to user.
+   * **1.1.5.2.)** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
+   * **1.1.5.3.)** Trading users shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+
+
+
 
 ## 1.2. Trading
    1.2.1. Trading users shall trade and follow any trading equipment that is available in the action time.<br>
@@ -79,9 +90,9 @@ trading equipment.
    1.6.1 Each trading equipment shall be available for the prediction.<br> 
 
 ## 1.7. Searching
-   1.7.1 The application shall support location-based search.<br> 
-   1.7.2 The application shall allow semantic search.<br> 
-   1.7.3 Searching process shall consider all the information available in user profiles and trading equipment.<br> 
+   1.7.1 The application shall support location-based search 
+   1.7.2 The application shall allow semantic search.
+   1.7.3 Searching process shall consider all the information available in user profiles and trading equipment.
 
 ## 1.8. Trading Equipment
    1.8.1 The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. <br>
