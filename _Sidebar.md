@@ -1,6 +1,11 @@
 ### :house: [__Home__](https://github.com/bounswe/bounswe2019group7/wiki) 
 
 #
+### Project
+* [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
+* [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
+
+#
 ### :man_office_worker: Group Members
 *   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
 *   [Alican Şafak Özdek](https://github.com/bounswe/bounswe2019group7/wiki/Alican-%C5%9Eafak-%C3%96zdek)
@@ -25,9 +30,6 @@
 * [Meeting #2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
 * [Meeting #3 - 26.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%233)
 
-
-# 
-* [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
-* [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
+#
 * [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
 
