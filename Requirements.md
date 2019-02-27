@@ -20,7 +20,7 @@
 # 1.FUNCTIONAL REQUIREMENTS
 
 
-## 1.1. Users
+## 1.1. User Requirements
 
 ### 1.1.1. User Types
   **1.1.1.1. All Users**
@@ -78,52 +78,46 @@
    * **1.1.5.3.)** Trading users shall also be able to use the Profit/Loss Section using the investments that they made in the Traders Platform.
 
 
-## 1.2. Notifications
-   * **1.2.1.)** The system shall notify users in accordance with alerts.
+## 1.2. System Requirements
+
+### 1.2.1. Notifications
+   * **1.2.1.1.)** The system shall notify users in accordance with alerts.
 
 
-## 1.3. Predictions
-   * **1.3.1.)** Each trading equipment shall be available for the prediction.
+### 1.2.2. Predictions
+   * **1.2.2.1.)** Each trading equipment shall be available for the prediction.
 
-## 1.4. Searching
-   * **1.4.1.)** The application shall support location-based search 
-   * **1.4.2.)** The application shall allow semantic search.
-   * **1.4.3.)** Searching process shall consider all the information available in user profiles and trading equipment.
-
-
-## 1.5. Trading Equipment
-   * **1.5.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
-   * **1.5.2.)** Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
+### 1.2.3. Searching
+   * **1.2.3.1.)** The application shall support location-based search 
+   * **1.2.3.2.)** The application shall allow semantic search.
+   * **1.2.3.3.)** Searching process shall consider all the information available in user profiles and trading equipment.
 
 
-## 1.6. Recommendation System
-
-### 1.6.1 Recommended People
-   * **1.6.1.1.)** The system shall be able to recommend people to follow.
-
-### 1.6.2 Recommended Articles
-   * **1.6.2.1.)** The system shall be able to recommend articles to read.
-   
-### 1.6.3 Recommended Trading Equipment
-   * **1.6.3.1.)** The system shall be able to recommend trading equipments to follow.
+### 1.2.4. Trading Equipment
+   * **1.2.4.1.)** The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+   * **1.2.4.2.)** Each trading equipment shall include the information of the previous close, percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
 
 
+### 1.2.5. Recommendation System
+   * **1.2.5.1.)** The system shall be able to recommend people to follow.
+   * **1.2.5.2.)** The system shall be able to recommend articles to read.
+   * **1.2.5.3.)** The system shall be able to recommend trading equipments to follow.
 
-## 1.7. Economic Events
-   * **1.7.1.)** Economic events shall have different significance levels.
-   * **1.7.2.)** Each economic event shall have a numeric result which shows the actual value, the forecast value	and the previous value of the related trading equipment.
-   * **1.7.3.)**  Basic users and trading users shall be able to filter economic events by considering their significance level and country base.
-   * **1.7.4.)**  Basic users and trading users shall be able to search economic events.
+### 1.2.6. Economic Events
+   * **1.2.6.1.)** Economic events shall have different significance levels.
+   * **1.2.6.2.)** Each economic event shall have a numeric result which shows the actual value, the forecast value	and the previous value of the related trading equipment.
+   * **1.2.6.3.)**  Basic users and trading users shall be able to filter economic events by considering their significance level and country base.
+   * **1.2.6.4.)**  Basic users and trading users shall be able to search economic events.
 
 
-## 1.8. Database 
-   * **1.8.1.)** System shall store user information in database.
-   * **1.8.2.)** System shall store trade equipments in database.
-   * **1.8.3.)** System shall store follower relations in database.
-   * **1.8.4.)** System shall store portfolios in database.
-   * **1.8.5.)** System shall store user histories in database.
-   * **1.8.6.)** System shall store user preferences in database.
-   * **1.8.7.)** Information in the database shall be able to be updated.
+### 1.2.7. Database 
+   * **1.2.7.1.)** System shall store user information in database.
+   * **1.2.7.2.)** System shall store trade equipments in database.
+   * **1.2.7.3.)** System shall store follower relations in database.
+   * **1.2.7.4.)** System shall store portfolios in database.
+   * **1.2.7.5.)** System shall store user histories in database.
+   * **1.2.7.6.)** System shall store user preferences in database.
+   * **1.2.7.7.)** Information in the database shall be able to be updated.
 
 
 
