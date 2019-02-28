@@ -5,7 +5,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
 * [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
 * [Personas](https://github.com/bounswe/bounswe2019group7/wiki/Personas)
-* [User Stories and Mockups](https://github.com/bounswe/bounswe2019group7/wiki/User-Stories-and-Mockups)
+* [Mockups](https://github.com/bounswe/bounswe2019group7/wiki/User-Stories-and-Mockups)
 
 
 
