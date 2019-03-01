@@ -1,4 +1,4 @@
-![](file:///C:/Users/lenovo/Documents/Events.png)### What is Annotation?
+### What is Annotation?
 
 Annotation is a way to create associations between distinct pieces of information. Annotations are generally used to convey information about a resource or associations between resources. In traditional sense, it is a common practice among readers to highlight important sections of a text or to write comments in the margins of a book. These kind of annotations allows readers to express their opinions. In the context of the Web, a simple example of such an annotation would include a comment or a tag on a single web page, image or a blog post about a news article.
 
