@@ -50,7 +50,7 @@
    * **1.1.2.1.1.** Basic Users shall provide their name, surname, e-mail address, and location (by specifying it on Google Maps).
    * **1.1.2.1.2.** Trading Users shall provide their name, surname, e-mail address, location (by specifying it on Google Maps), IBAN and TR Identity Number.
    * **1.1.2.1.3.** Users should be able to use Google account to retrieve necessary information for signing up.
-   * **1.1.2.1.4.** All users shall choose a password.(see 2.1.2)
+   * **1.1.2.1.4.** All users shall choose a password.([see 2.1.2](## 2.1. Security and Privacy))
 
 
 **1.1.2.2. Sign In**
