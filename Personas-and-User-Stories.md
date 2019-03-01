@@ -15,7 +15,6 @@
 As a student, he can follow currencies and stocks so that he can be informed money from the dealing spread. Also, he can follow the successful traders and examine comments about events. Beside these, he can read articles written by traders. By this way he knows the ideas of people who closely follow trading.
 ### Acceptance Criteria
 •	To do..
-![](C:\Users\GokdeEmir\Desktop\352\kemal)
 
 # Mahmut Eryaman- A Building Contractor
 ### User Story
