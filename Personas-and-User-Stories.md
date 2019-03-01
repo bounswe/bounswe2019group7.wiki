@@ -1,4 +1,6 @@
 # Kemal – A Student
+![kemal](https://user-images.githubusercontent.com/44062527/53662690-9bd7e100-3c74-11e9-8b11-d24534a40336.png)
+
 ### Demographics
 •	Bogazici University MSI Senior Student
 •	Loves economics
