@@ -39,8 +39,8 @@
 
 
   **1.1.1.3. Guests**
-  * **1.1.1.3.1.** Guests shall be able to view the price of a trading equipment.
-  * **1.1.1.3.2.** Guests shall be able to read user comments about trading equipment.
+  * **1.1.1.3.1.** Guests shall be able to view the price of a trading equipment and view the economic events, but shall not be able to follow them.
+  * **1.1.1.3.2.** Guests shall be able to read user comments about trading equipment and articles.
 
 
 
