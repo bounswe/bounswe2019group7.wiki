@@ -2,23 +2,26 @@
 ![kemal](https://user-images.githubusercontent.com/44062527/53662690-9bd7e100-3c74-11e9-8b11-d24534a40336.png)
 
 ### Demographics
-•	Bogazici University MSI Senior Student
-•	Loves economics
-•	Follow trading issues, economic current events
-•	22 years old
-•	Checks the currency exchange rates, stocks  regularly
-•	Reads news and events about trading equipment.
+- Bogazici University MSI Senior Student
+- Loves economics
+- Follow trading issues, economic current events
+- 22 years old
+- Checks the currency exchange rates, stocks  regularly
+- Reads news and events about trading equipment.
 ### Goals
-•	Wants to be informed about economic situations.
-•	Wants to learn people’s ideas (comments) about future of trading.
-•	Wants to be informed about price of trading equipment.
-•	Wants to learn the investment options after graduation.
+- Wants to be informed about economic situations.
+- Wants to learn people’s ideas (comments) about future of trading.
+- Wants to be informed about price of trading equipment.
+- Wants to learn the investment options after graduation.
 ### User Story
 As a student, he can follow currencies and stocks so that he can be informed money from the dealing spread. Also, he can follow the successful traders and examine comments about events. Beside these, he can read articles written by traders. By this way he knows the ideas of people who closely follow trading.
 ### Acceptance Criteria
-•	To do..
+- Users shall be able to follow other users. (1.1.1.1.3.)
+- A private user profile shall be seen only by it’s followers. (1.1.1.1.8.)
+- Users shall be able to comment about trading equipments and articles. (1.1.1.1.5.)
+- Users shall be able to follow the values related to any trading equipment that is available. (1.1.1.1.6.)
 
-# Mahmut Eryaman- A Building Contractor
+# Mahmut Eryaman - A Building Contractor
 ### User Story
 As a trader, he can buy and sell currencies and stocks very frequently so that he can gain money from the dealing spread. Also, he can follow the succesful traders and make comments to their posts. Furthermore, he can follow specific trading equipments and set alarms for them so that he miss nothing.
 ### Demographics
@@ -30,7 +33,15 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 - Wants to gain money from day trading.
 - Wants to stalk richer people's investmensts.
 ### Acceptance Criteria
-- To do..
+- Users shall be able to follow the values related to any trading equipment that is available. (1.1.1.1.6.)
+- Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits. (1.1.1.2.2.)
+- Trading users shall provide their name, surname, e-mail address, location (by specifying it on Google Maps), IBAN and TR Identity Number. (1.1.2.1.2.)
+- Trading users shall also be able to use the Profit/Loss Section using the investments that they made in the Traders Platform. (1.1.5.3.)
+- Profit/Loss section shall be private to user. (1.1.5.1.) 
+
+ 
+ 
+
 
 
 
