@@ -1,5 +1,5 @@
 # GLOSSARY 
-
+* **All Users:** It can be a basic user or a trading user.
 * **Annotation:** A term refer to documentation and comments that may be found on code logic.
 * **Basic Users:** A person who is registered and able to access the basic functionalities of the platform.
 * **Economic Event:** Events having impact on trading equipments. (e.g., Meetings of the Central Bank of the Republic of Turkey or a speech of the president of Federal Reserve Bank of New York.)
