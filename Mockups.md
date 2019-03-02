@@ -53,7 +53,7 @@ Kemal is a student who is interested in economics. He wants to follow daily tren
 
 ![events](https://user-images.githubusercontent.com/32497010/53664734-14896e00-3c72-11e9-9d49-c6455fdc67ac.png)
 
-5.A news about Bitcoin in the **"Events"** section attracts his attention. So Kemal wanted learn more about cryptocurrencies by reading articles that is written by expert investors in the **"Articles"** section.
+5.A news about Bitcoin in the **"Events"** section attracts his attention. So Kemal wants to learn more about cryptocurrencies by reading articles that is written by expert investors in the **"Articles"** section.
 
 ![articles](https://user-images.githubusercontent.com/32497010/53664877-8497f400-3c72-11e9-92ac-5adc5059489e.png)
 
