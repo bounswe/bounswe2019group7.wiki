@@ -1,5 +1,16 @@
+### :house: [__Home__](https://github.com/bounswe/bounswe2019group7/wiki) 
 
-### Group Members
+#
+### 💻 Project
+* [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
+* [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
+* [Personas and User Stories](https://github.com/bounswe/bounswe2019group7/wiki/Personas-and-User-Stories)
+* [Mockups](https://github.com/bounswe/bounswe2019group7/wiki/Mockups)
+
+
+
+#
+### :man_office_worker: Group Members
 *   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
 *   [Alican Şafak Özdek](https://github.com/bounswe/bounswe2019group7/wiki/Alican-%C5%9Eafak-%C3%96zdek)
 *   [Alihan Çelikcan](https://github.com/bounswe/bounswe2019group7/wiki/Alihan-%C3%87elikcan)
@@ -15,13 +26,15 @@
 ### :mag: Research
 * [Favourite Repos](https://github.com/bounswe/bounswe2019group7/wiki/Favourite-Repos)
 * [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
+* [W3C Web Annotation Protocol/Data Model](https://github.com/bounswe/bounswe2019group7/wiki/W3C-Web-Annotation-Protocol-and-Data-Model)
+* [Effort Estimation](https://github.com/bounswe/bounswe2019group7/wiki/Effort-Estimation)
+* [Tracking Issues and Review Mechanism](https://github.com/bounswe/bounswe2019group7/wiki/Tracking-Issues-and-Review-Mechanism)
+
 #
-### Meeting Notes
-* [Meeting#2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
-* [Meeting#1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
+### :memo: Meeting Notes
+* [Meeting #1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
+* [Meeting #2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
+* [Meeting #3 - 26.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%233)
 
-# 
+#
 * [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
-
-
-
