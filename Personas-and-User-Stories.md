@@ -48,12 +48,13 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 
 # Didem Aksoy - A new graduated student
 ### User Story
-As a new graduated student, Didem is curious about cryptocurrencies. She has just learned the platform from twitter phenomena who has knowledge about this new trending exchange tool. She is seeking for a role model. Thus, she hears Bill Rashford and his successful experience. She signs up to the website and checks his portfolios.  
+As a new graduated student, Didem is curious about cryptocurrencies. She has just learned the platform from social media phenomena who have knowledge about this new trending exchange tool. She is seeking for a role model. Thus, she hears Bill Rashford and his successful experience. She signs up to the website and checks his portfolios.  
 ### Demographics
 - Interested in politics.
 - His biggest passion is gaining easy money.
 - 24 years old.
 - Registered to the system as a basic user.
+- Follows cryptocurrency news from social media day and night.
 ### Goals
 - Wants to gain money from short-term trading.
 - Wants to stalk successful people's investments.
