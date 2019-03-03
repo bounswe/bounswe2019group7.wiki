@@ -22,7 +22,7 @@ Mahmut clicked the USD link on the table.
 <br>
 <br>
 
-4. On the **Currencies >> USD** page, there are some charts about USD/TRY like 'USD/TRY Overwiew'. There are some buttons on the right 'Add to My Portfolio', 'Follow', 'Create an Alarm' so that a user get information about this equipment if s/he wants. At the bottom part, there is an investment section for this equipment. When s/he enters the quantity of US Dollars s/he wants to buy, he automatically get the quantity of Turkish Liras in return.<br>
+4. On the **Currencies >> USD** page, there are some charts about USD/TRY like 'USD/TRY Overview'. There are some buttons on the right 'Add to My Portfolio', 'Follow', 'Create an Alarm' so that a user get information about this equipment if s/he wants. At the bottom part, there is an investment section for this equipment. When s/he enters the quantity of US Dollars s/he wants to buy, he automatically get the quantity of Turkish Liras in return.<br>
 Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 ![4](https://user-images.githubusercontent.com/32442072/53592816-1a1a8180-3ba8-11e9-97ce-a6b6d8b782a5.PNG)
 <br>
