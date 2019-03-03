@@ -40,8 +40,11 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 - Users shall be able to follow the values related to any trading equipment that is available. (1.1.1.1.6.)
 - Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits. (1.1.1.2.2.)
 - Trading users shall provide their name, surname, e-mail address, location (by specifying it on Google Maps), IBAN and TR Identity Number. (1.1.2.1.2.)
+- All users shall be able to sign in by providing their e-mail and password.(1.1.2.2.1)
 - Trading users shall also be able to use the Profit/Loss Section using the investments that they made in the Traders Platform. (1.1.5.3.)
-- Profit/Loss section shall be private to user. (1.1.5.1.) 
+- Profit/Loss section shall be private to user. (1.1.5.1.)
+- The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. (e.g., Trade Indices: S&P 500 Futures, S&P 500 and Nasdaq 100. Stocks: Deutsche Bank AG, Apple, Turkish Airlines. ETFs: SPDR S&P 500, iShares Russell 2000, United States Oil. Commodities: Gold, Silver, Brent Oil. Currencies: EUR/USD, TRY/EUR, TRY/USD. Funds: Vanguard 500 Index Admiral, PrivatFonds: Kontrolliert, Fidelity Contrafund. Bonds: U.S. 10Y, U.S. 5Y, U.S. 2Y. Cryptocurrencies: BTC/USD, ETH/USD, XRP/USD.)(1.2.4.1.)
+- The application shall have a web version.(2.3.1.)
 
  
  
