@@ -14,7 +14,7 @@
 - Wants to be informed about price of trading equipment.
 - Wants to learn the investment options after graduation.
 ### User Story
-Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionaly, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
+Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionally, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
 ### Acceptance Criteria
 - A private user profile shall be seen only by it’s followers. (1.1.1.1.8.)
 - All users shall be able to share ideas as an article.(1.1.1.1.4.)
@@ -27,7 +27,7 @@ Kemal wants to track currencies, stocks and commodities. Also, he wishes to know
 
 # Mahmut Eryaman - A Building Contractor
 ### User Story
-As a trader, he can buy and sell currencies and stocks very frequently so that he can gain money from the dealing spread. Also, he can follow the succesful traders and make comments to their posts. Furthermore, he can follow specific trading equipments and set alarms for them so that he miss nothing.
+As a trader, he can buy and sell currencies and stocks very frequently so that he can gain money from the dealing spread. Also, he can follow the successful traders and make comments to their posts. Furthermore, he can follow specific trading equipments and set alarms for them so that he miss nothing.
 ### Demographics
 - Interested in constructural projects.
 - His biggest passion is money.
@@ -35,7 +35,7 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 - Registered to the system as a trader.
 ### Goals
 - Wants to gain money from day trading.
-- Wants to stalk richer people's investmensts.
+- Wants to stalk richer people's investments.
 ### Acceptance Criteria
 - Users shall be able to follow the values related to any trading equipment that is available. (1.1.1.1.6.)
 - Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits. (1.1.1.2.2.)
@@ -46,9 +46,24 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 - The trading equipments shall be available on the site in the form of trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. (e.g., Trade Indices: S&P 500 Futures, S&P 500 and Nasdaq 100. Stocks: Deutsche Bank AG, Apple, Turkish Airlines. ETFs: SPDR S&P 500, iShares Russell 2000, United States Oil. Commodities: Gold, Silver, Brent Oil. Currencies: EUR/USD, TRY/EUR, TRY/USD. Funds: Vanguard 500 Index Admiral, PrivatFonds: Kontrolliert, Fidelity Contrafund. Bonds: U.S. 10Y, U.S. 5Y, U.S. 2Y. Cryptocurrencies: BTC/USD, ETH/USD, XRP/USD.)(1.2.4.1.)
 - The application shall have a web version.(2.3.1.)
 
- 
- 
-
-
+# Didem Aksoy - A new graduated student
+### User Story
+As a new graduated student, Didem is curious about cryptocurrencies. She has just learned the platform from twitter phenomena who has knowledge about this new trending exchange tool. She is seeking for a role model. Thus, she hears Bill Rashford and his successful experience. She signs up to the website and checks his portfolios.  
+### Demographics
+- Interested in politics.
+- His biggest passion is gaining easy money.
+- 24 years old.
+- Registered to the system as a basic user.
+### Goals
+- Wants to gain money from short-term trading.
+- Wants to stalk successful people's investments.
+- Wants to get notified in accordance with alerts.
+### Acceptance Criteria
+- All users shall have a “Profit/Loss” and an "Events" section. (1.1.1.1.1)
+- All users shall have at least one Portfolio. (1.1.1.1.2)
+- All user should be able to follow other users. (1.1.1.1.3)
+- All users shall be able to sign in by providing their e-mail and password. (1.1.2.2.1.)
+- Basic users and trading users shall be able to share their portfolio in their profile page and follow other users' shared portfolio. (1.1.4.3.)
+- The system shall notify users in accordance with alerts. (1.2.1.1)
 
 
