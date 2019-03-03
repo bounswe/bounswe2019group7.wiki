@@ -4,7 +4,7 @@
 ### Demographics
 - Bogazici University MIS Senior Student
 - Loves economics
-- Follow trading issues, economic current events
+- Tracks trading issues, economic current events
 - 22 years old
 - Checks the currency exchange rates, stocks  regularly
 - Reads news and events about trading equipment.
@@ -14,7 +14,7 @@
 - Wants to be informed about price of trading equipment.
 - Wants to learn the investment options after graduation.
 ### User Story
-As a student, he can follow currencies and stocks so that he can be informed money from the dealing spread. Also, he can follow the successful traders and examine comments about events. Beside these, he can read articles written by traders. By this way he knows the ideas of people who closely follow trading.
+Kemal wants to track currencies and stocks. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionaly, He finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
 ### Acceptance Criteria
 - A private user profile shall be seen only by it’s followers. (1.1.1.1.8.)
 - All users shall be able to share ideas as an article.(1.1.1.1.4.)
