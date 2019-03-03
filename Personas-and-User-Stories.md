@@ -16,10 +16,14 @@
 ### User Story
 As a student, he can follow currencies and stocks so that he can be informed money from the dealing spread. Also, he can follow the successful traders and examine comments about events. Beside these, he can read articles written by traders. By this way he knows the ideas of people who closely follow trading.
 ### Acceptance Criteria
-- Users shall be able to follow other users. (1.1.1.1.3.)
+- Guests shall be able to view the price of a trading equipment and view the economic events, but shall not be able to follow them. (1.1.1.3.1.)
+- Guests shall be able to read user comments about trading equipment and articles.(1.1.1.3.2.)
+- Profile can be either public or private to other users.(1.1.3.1.)
+- In order to see the contents in a private user profile, user should be followed.(1.1.3.2.)
 - A private user profile shall be seen only by it’s followers. (1.1.1.1.8.)
+- All users shall be able to share ideas as an article.(1.1.1.1.4.)
 - Users shall be able to comment about trading equipments and articles. (1.1.1.1.5.)
-- Users shall be able to follow the values related to any trading equipment that is available. (1.1.1.1.6.)
+- The application shall have a mobile (Android) version.(2.3.1.)
 
 # Mahmut Eryaman - A Building Contractor
 ### User Story
