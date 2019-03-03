@@ -28,7 +28,8 @@
 * [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
 * [W3C Web Annotation Protocol/Data Model](https://github.com/bounswe/bounswe2019group7/wiki/W3C-Web-Annotation-Protocol-and-Data-Model)
 * [Effort Estimation](https://github.com/bounswe/bounswe2019group7/wiki/Effort-Estimation)
-* [Tracking Issues and Review Mechanism] (https://github.com/bounswe/bounswe2019group7/wiki/Tracking-Issues-and-Review-Mechanism)
+* [Tracking Issues and Review Mechanism](https://github.com/bounswe/bounswe2019group7/wiki/Tracking-Issues-and-Review-Mechanism)
+
 #
 ### :memo: Meeting Notes
 * [Meeting #1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
