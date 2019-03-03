@@ -58,8 +58,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 6. Kemal chooses an article he likes and enjoys it!
 
 ![reading 2](https://user-images.githubusercontent.com/32497010/53664951-bc9f3700-3c72-11e9-8445-1b7a4b90f4b0.png)
-
-
+<br>_Comment section of the article is not seen because of the length of the article. Guest users can see the comments made by trading and basic users._
 
 
 
