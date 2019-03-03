@@ -34,7 +34,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 # Story #2
 
-Kemal is a economics student. He wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionaly, He finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements.
+Kemal is an economics student. He wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches at Google Play and finds this app meets his wishes. Additionaly, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements.
 
 
 1.Kemal opens our application and because he wants to explore the new app he continues as a guest.
@@ -57,7 +57,7 @@ Kemal is a economics student. He wants to track currencies, stocks and commoditi
 
 ![articles](https://user-images.githubusercontent.com/32497010/53664877-8497f400-3c72-11e9-92ac-5adc5059489e.png)
 
-6.Kemal choses an article that he likes and enjoys it!
+6.Kemal chooses an article he likes and enjoys it!
 
 ![reading 2](https://user-images.githubusercontent.com/32497010/53664951-bc9f3700-3c72-11e9-8445-1b7a4b90f4b0.png)
 
