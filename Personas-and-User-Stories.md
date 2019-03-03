@@ -14,7 +14,7 @@
 - Wants to be informed about price of trading equipment.
 - Wants to learn the investment options after graduation.
 ### User Story
-Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionaly, He finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
+Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionaly, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
 ### Acceptance Criteria
 - A private user profile shall be seen only by it’s followers. (1.1.1.1.8.)
 - All users shall be able to share ideas as an article.(1.1.1.1.4.)
