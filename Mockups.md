@@ -34,7 +34,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 # Story #2
 
-Kemal is a student who is interested in economics. He wants to follow daily trends of trading equipments such as currencies, stocks and commodities. Also he wants to learn more about real economics by following important economic events and reading articles written by experts.
+Kemal is a economics student. He wants to track currencies and stocks. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionaly, He finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
 
 
 1.Kemal opens our application and because he wants to explore the new app he continues as a guest.
