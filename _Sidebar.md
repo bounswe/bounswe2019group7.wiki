@@ -1,7 +1,7 @@
 ### :house: [__Home__](https://github.com/bounswe/bounswe2019group7/wiki) 
 
 #
-### Project
+### 💻 Project
 * [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
 * [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
 * [Personas and User Stories](https://github.com/bounswe/bounswe2019group7/wiki/Personas-and-User-Stories)
