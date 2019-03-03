@@ -34,68 +34,15 @@ _Location:_ CMPE Lounge
 ***
 ## Tasks
 
-**Note:** Deadline for all tasks is _15/02/2019_
-
-1. **Tags for the issues will be determined.**
-    * Seyfi Kutay Kılıç
-    * Esra Yılmaz
-    * Merve İlik
-    * Nazım Berke Metin
-    * Kemal Duru
-
-2. **README file will be edited.**
-    * Muhammed Emir Gökdemir
-
-3. **Meeting report will be posted on GitHub.**
-    * Alperen Bağ
-
-4. **Slack page will be created.**
-    * Alihan Çelikcan
-
-5. **Research about Wiki pages will be made.**
-    * Alican Şafak Özdek
-
-6. **Meeting Coordinator for next week.**
-    * Alican Şafak Özdek
-
-7. **Action issues will be created. These action issues include tasks assigned to members.**
-    * Ahmet Emir Kocaağa
-
-8. **Research about Git version control system will be made.**
-    * Seyfi Kutay Kılıç
-    * Muhammed Emir Gökdemir
-    * Esra Yılmaz
-    * Merve İlik
-    * Alperen Bağ
-    * Alihan Çelikcan
-    * Nazım Berke Metin
-    * Kemal Duru
-    * Alican Şafak Özdek
-    * Utku Alhan
-    * Ahmet Emir Kocaağa
-
-9. **Favorite Git repos will be determined and introduced briefly.**
-    * Seyfi Kutay Kılıç
-    * Muhammed Emir Gökdemir
-    * Esra Yılmaz
-    * Merve İlik
-    * Alperen Bağ
-    * Alihan Çelikcan
-    * Nazım Berke Metin
-    * Kemal Duru
-    * Alican Şafak Özdek
-    * Utku Alhan
-    * Ahmet Emir Kocaağa
-
-10. **Personal space will be created on wiki.**
-    * Seyfi Kutay Kılıç
-    * Muhammed Emir Gökdemir
-    * Esra Yılmaz
-    * Merve İlik
-    * Alperen Bağ
-    * Alihan Çelikcan
-    * Nazım Berke Metin
-    * Kemal Duru
-    * Alican Şafak Özdek
-    * Utku Alhan
-    * Ahmet Emir Kocaağa
+| Task No| Task | Person | Deadline | 
+| :---: | :---: | :---: | :---: | 
+| 1 | Tags for the issues will be determined | Seyfi Kutay Kılıç <br> Esra Yılmaz <br> Merve İlik <br> Nazım Berke Metin <br> Kemal Duru | 15.02.2019 @ 23:59 |
+| 2 | README file will be edited | Muhammed Emir Gökdemir| 15.02.2019 @ 23:59 | 
+| 3 | Meeting report will be posted on GitHub | Alperen Bağ | 15.02.2019 @ 23:59 |
+| 4 | Slack page will be created | Alihan Çelikcan | 15.02.2019 @ 23:59 | 
+| 5 | Research about Wiki pages will be made | Alican Şafak Özdek | 15.02.2019 @ 23.59 |  
+| 6 | Meeting Coordinator for next week | Alican Şafak Özdek | 15.02.2019 @ 23.59 |
+| 7 | Action issues will be created. These action issues include tasks assigned to members | Ahmet Emir Kocaağa | 15.02.2019 @ 23.59 | 
+| 8 | Research about Git version control system will be made | Everyone | 15.02.2019 @ 23.59 | 
+| 9 | Favorite Git repos will be determined and introduced briefly | Everyone | 15.02.2019 @ 23:59 | 
+| 10 | Personal space will be created on wiki | Everyone | 15.02.2019 @ 23:59 | 
