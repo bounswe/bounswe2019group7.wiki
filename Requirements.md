@@ -23,7 +23,7 @@
 ## 1.1. User Requirements
 
 ### 1.1.1. User Types
-  **1.1.1.1. All Users**
+  **1.1.1.1. All Users (except guests)**
   *  **1.1.1.1.1.** All users shall have a “Profit/Loss” and an "Events" section.
   *  **1.1.1.1.2.** All users shall have at least one Portfolio.
   *  **1.1.1.1.3.** All users shall be able to follow other users.
