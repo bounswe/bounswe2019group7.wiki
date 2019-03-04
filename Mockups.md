@@ -63,9 +63,9 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 # Story #3
 
-Didem Aksoy is a basic user. Se wants to see another user's portfolio. <br>
+Didem Aksoy is a basic user. She wants to see another user's portfolio. <br>
 
-1. Didem enters to the website and sign up.  <br>
+1. Didem enters to the website and signs up.  <br>
 ![1](https://user-images.githubusercontent.com/9327203/53701026-e2127900-3e09-11e9-8d17-cca8bccc60a8.png)
 <br>
 <br>
@@ -88,7 +88,7 @@ Initially, Didem wants to go Bill Rashford's profile so she writes it to the sea
     * on the top left, there is Bill Rashford's profile picture. 
     * on the top-right, there are Portfolio, Follow and Create Alarm buttons. 
     * in the middle, there is Bill Rashford's Prediction Success Rate. 
-    * on the buttom, there is Bill Rashford's last investments. <br>
+    * on the bottom, there is Bill Rashford's last investments. <br>
 Didem clicked the Portfolio link. <br>
 ![4](https://user-images.githubusercontent.com/9327203/53701030-e8a0f080-3e09-11e9-8944-a05cddc69e4c.png)
 <br>
