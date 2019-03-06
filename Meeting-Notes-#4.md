@@ -1,7 +1,7 @@
 ## Meeting Details
 _Time:_ 05/03/2019 - 17.00
 
-_Location:_ CMPE Lounge
+_Location:_ BM B3
 
 ***
 ## Attendees
@@ -36,7 +36,7 @@ _Location:_ CMPE Lounge
 ## Decisions Taken
 1. Seyfi Kutay Kılıç will be moderator of next week.
 2. There will be reviewers, like last week. 
-3. Review mechanism will be changed. ahmet emir
+3. Review mechanism will be changed.
 4. Use Case diagram and Class Diagram are assigned this week. Next week, Sequence Diagram will be assigned to 4 members.
 6. There will be meeting to prepare Class diagram. Participants will meet on Sunday at 12 o'clock. 
 6. There are two reviewers for Use Case Diagram, these reviewers will research, then evaluate with their knowledge.
@@ -48,7 +48,7 @@ _Location:_ CMPE Lounge
 | Task No| Task | Person | Deadline | 
 | :---: | :---: | :---: | :---: | 
 | 1 | Changing of review mechanism | Ahmet Emir Kocaağa | 10.03.2019 @ 23:59 |
-| 2 | Preparation of Use Case Diagram | Muhammed Emir Gökdemir, Alican  Şafak Özdek | 09.03.2019 @ 12:00 | 
+| 2 | Preparation of Use Case Diagram | Muhammed Emir Gökdemir, Alican Şafak Özdek | 09.03.2019 @ 12:00 | 
 | 3 | Preparation of Class Diagram | Ahmet Emir Kocaağa, Seyfi Kutay Kılıç, Alperen Bağ, Esra Yılmaz | 10.03.2019 @ 23:59 |
 | 4 | Review of Use Case Diagram | Alihan Çelikcan, Merve İlik | 09.03.2019 @ 23:59 | 
 | 5 | Review of Class Diagram | Ahmet Emir Kocaağa, Seyfi Kutay Kılıç, Alperen Bağ, Esra Yılmaz | 10.03.2019 @ 23:59 | 
