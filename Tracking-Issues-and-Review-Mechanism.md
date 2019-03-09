@@ -12,3 +12,4 @@ Routine usage of our project board is explained below;
 4. Needs Review column should be checked by group members regularly in order to contribute to the refinement of the work. Discussions and suggestions will be made by writing comments to the issue.
 5. When the deadline for the reviews passed, the issue card will be moved to Done section by assignee.
 6. Moderator of the week will track the usage of board and remind the assignees if needed.
+7. A reviewer, who has participated in PS, will be selected weekly and responsible for general review.
