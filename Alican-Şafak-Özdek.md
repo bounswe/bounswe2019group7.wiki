@@ -1,7 +1,7 @@
 ## About Me 
 Hi, there! My name is Alican Şafak ÖZDEK. I am a junior computer engineering student at Bogazici University. 
 
-**Areas of interest:** Deep Neural Networks, Reinforcement Learning, Parallel Processing
+**Areas of interest:** Deep Neural Networks, Cloud Computing, Parallel Processing
 
 ### Things that I love
 * Power Metal 🎸
