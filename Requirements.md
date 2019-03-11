@@ -36,6 +36,7 @@
   **1.1.1.2. Only Trading Users**
   * **1.1.1.2.1.** Trading Users shall have a “My Investments” section.
   * **1.1.1.2.2.** Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+  * **1.1.1.2.2.** Trading users shall have different success rates for each trading equipment on which they made prediction.
 
 
   **1.1.1.3. Guests**
