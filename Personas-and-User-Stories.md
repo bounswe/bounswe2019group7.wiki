@@ -1,4 +1,7 @@
 # Mahmut Eryaman - A Building Contractor
+### User Scenario
+Mahmut Eryaman is a passionate building contractor who funds great building projects every year. Since he has lots of money, he wants to protect the value of his money by investing the true trading equipments. When he was researching for a proper trading platform, he saw traders.com then he becomes very excited. Then, he immediately sign up to the platform for investing to the true eqipments periodically and become a succesful trader. Also, he started to read articles about the trading equipments and global economics so he becomes wiser and wiser. Now, he wants began to gaining money from the dealing spread using traders.com.
+
 ### User Story
 As a trader, he can buy and sell currencies and stocks very frequently so that he can gain money from the dealing spread. Also, he can follow the successful traders and make comments to their posts. Furthermore, he can follow specific trading equipments and set alarms for them so that he miss nothing.
 ### Demographics
