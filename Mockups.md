@@ -11,8 +11,7 @@
 
 2. Main page displays on the screen.<br>
 Initially, Mahmut wants to invest on gold because there is a decrease in its value but suddenly he sees that a followed person, named Ahmet İmrendi, had invested his TRY to USD. Therefore, he clicked the **Currencies** on the left to get information about USD.<br>
-![2](https://user-images.githubusercontent.com/32442072/53592805-1555cd80-3ba8-11e9-9063-12227d80fd12.PNG)
-<br>
+![2](https://user-images.githubusercontent.com/32442072/54280315-3bb43980-45a8-11e9-9bb2-59c501369aaf.PNG)<br>
 <br>
 
 3. On the **Currencies** page, there is a table showing the value of TRY against other currencies. Mahmut clicked the USD link on the table.
@@ -27,8 +26,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 <br>
 
 5. When he clicked the 'Invest' button, the platform redirects him to the main page and there is an alert for notifying the accomplishment of the investment operation.<br>
-![5](https://user-images.githubusercontent.com/32442072/53592818-1b4bae80-3ba8-11e9-8767-bdbb861090b4.PNG) 
-
+![5](https://user-images.githubusercontent.com/32442072/54280330-4078ed80-45a8-11e9-9c72-9df1ceaf6251.PNG)
 
 # Story #2
 
