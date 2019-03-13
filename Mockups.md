@@ -10,7 +10,7 @@
 <br>
 
 2. Main page displays on the screen.<br>
-Initially, Mahmut wants to invest on gold because there is a decrease in its value but suddenly he sees that a followed person, named Ahmet İmrendi, had invested his TRY to USD. Therefore, he clicked the **Currencies** on the left to get information about USD.<br>
+Initially, Mahmut wants to invest on gold because there is a decrease in its value but suddenly he sees that a followed person, named Ahmet İmrendi, had written an article about TRY vs USD. Therefore, he clicked the **Currencies** on the left to get information about USD.<br>
 ![2](https://user-images.githubusercontent.com/32442072/54280315-3bb43980-45a8-11e9-9bb2-59c501369aaf.PNG)<br>
 <br>
 
