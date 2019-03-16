@@ -47,7 +47,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 ![Set City](https://user-images.githubusercontent.com/32497010/54477396-1164b500-4810-11e9-9e34-59132ad9c50d.png)
 
-5. Kemal is deeply interested in blockchain and he wants to improve his knowledge on this subject. So Kemal wants to learn more about the future of cryptocurrencies by reading articles that is written by expert investors in the **"Articles"** section.
+5. Kemal is deeply interested in blockchain and he wants to improve his knowledge on this subject. Especially he is curious about the future of cryptocurrencies. So he goes to **"Articles"** section and discovers some articles that is written by expert investors. 
 
 ![articles](https://user-images.githubusercontent.com/32497010/53664877-8497f400-3c72-11e9-92ac-5adc5059489e.png)
 
