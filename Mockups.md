@@ -37,7 +37,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 2. In the homepage, daily progress of some selected markets like popular stocks, currencies and commodities can be seen.
 
-![home](https://user-images.githubusercontent.com/32497010/53664138-616c4500-3c70-11e9-8e1b-cb109cae59ea.png)
+![Sign In](https://user-images.githubusercontent.com/32497010/54477378-e24e4380-480f-11e9-86c7-b894cfa2bccf.png)
 
 3. Kemal opens the menu by clicking the menu bar. In the menu, there are many sections including events,articles and various trading equipments. Since Kemal is curious about economic news, he chooses **"Events"** section.
 
@@ -45,9 +45,9 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 4. In the **"Events"** section, Kemal reads some of the major economic events and news of the day.
 
-![events](https://user-images.githubusercontent.com/32497010/53664734-14896e00-3c72-11e9-9d49-c6455fdc67ac.png)
+![Set City](https://user-images.githubusercontent.com/32497010/54477396-1164b500-4810-11e9-9e34-59132ad9c50d.png)
 
-5. A news about Bitcoin in the **"Events"** section attracts his attention. So Kemal wants to learn more about cryptocurrencies by reading articles that is written by expert investors in the **"Articles"** section.
+5. Kemal is deeply interested in blockchain and he wants to improve his knowledge on this subject. So Kemal wants to learn more about the future of cryptocurrencies by reading articles that is written by expert investors in the **"Articles"** section.
 
 ![articles](https://user-images.githubusercontent.com/32497010/53664877-8497f400-3c72-11e9-92ac-5adc5059489e.png)
 
