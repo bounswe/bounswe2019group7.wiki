@@ -42,3 +42,6 @@
 
 ![Sequence Diagram Follow A User (1)](https://user-images.githubusercontent.com/37846781/54495195-beaff980-48f2-11e9-9693-009ad6a00a61.jpeg)
 
+## Make a profile public to private
+
+![Public to private](https://user-images.githubusercontent.com/20817278/54499618-db652500-4924-11e9-9467-a34f50740953.png)
