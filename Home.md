@@ -6,6 +6,7 @@
 * [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
 * [Personas and User Stories](https://github.com/bounswe/bounswe2019group7/wiki/Personas-and-User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2019group7/wiki/Mockups)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Use-Case-Diagram)
 
 
 
