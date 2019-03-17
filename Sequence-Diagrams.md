@@ -44,4 +44,4 @@
 
 ## Make a profile public to private
 
-![Public to private](https://user-images.githubusercontent.com/20817278/54499618-db652500-4924-11e9-9467-a34f50740953.png)
+![Public to private](https://user-images.githubusercontent.com/20817278/54499631-f9328a00-4924-11e9-91b7-7917bbcb1926.png)
