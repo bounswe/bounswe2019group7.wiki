@@ -7,7 +7,7 @@
 * [Personas and User Stories](https://github.com/bounswe/bounswe2019group7/wiki/Personas-and-User-Stories)
 * [Mockups](https://github.com/bounswe/bounswe2019group7/wiki/Mockups)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Use-Case-Diagram)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2019group7/wiki/Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Class-Diagram) * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group7/wiki/Sequence-Diagrams)
 
 
 
