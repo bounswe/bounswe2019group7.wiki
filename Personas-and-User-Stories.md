@@ -1,7 +1,6 @@
 # Mahmut Eryaman - A Building Contractor
 ### User Scenario
 Mahmut Eryaman is a passionate building contractor who funds great building projects every year. Since he has lots of money, he wants to protect the value of his money by investing the true trading equipments. When he was researching for a proper trading platform, he saw traders.com then he becomes very excited. Then, he immediately sign up to the platform for investing to the true eqipments periodically and become a succesful trader. Also, he started to read articles about the trading equipments and global economics so he becomes wiser and wiser. Now, he wants began to gaining money from the dealing spread using traders.com.
-
 ### User Story
 As a trader, he can buy and sell currencies and stocks very frequently so that he can gain money from the dealing spread. Also, he can follow the successful traders and make comments to their posts. Furthermore, he can follow specific trading equipments and set alarms for them so that he miss nothing.
 ### Demographics
@@ -25,7 +24,10 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 
 # Kemal – A Student
 ![kemal](https://user-images.githubusercontent.com/44062527/53662690-9bd7e100-3c74-11e9-8b11-d24534a40336.png)
-
+### User Scenario
+Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionally, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
+### User Story
+Kemal searchs an application in order to satisfy his wishes. He finds our application in a search engine then opens our application. Because he wants to explore the new app he continues as a guest. In the homepage, daily progress of some selected markets like popular stocks, currencies and commodities can be seen. Kemal opens the menu by clicking the menu bar. In the menu, there are many sections including events,articles and various trading equipments. Since Kemal is curious about economic news, he chooses "Events" section. In the "Events" section, Kemal reads some of the major economic events and news of the day. Kemal is deeply interested in blockchain and he wants to improve his knowledge on this subject. Especially he is curious about the future of cryptocurrencies. So he goes cryptocurrencies page and examine the cryptocurrencies' weekly states. After then, he goes to "Articles" section and discovers some articles that is written by expert investors. Kemal chooses an article about his interests, he likes and enjoys it!
 ### Demographics
 - Bogazici University MIS Senior Student
 - Loves economics
@@ -38,8 +40,6 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 - Wants to learn people’s ideas (comments) about future of trading.
 - Wants to be informed about price of trading equipment.
 - Wants to learn the investment options after graduation.
-### User Story
-Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionally, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
 ### Acceptance Criteria
 - A private user profile shall be seen only by it’s followers. (1.1.1.1.8.)
 - All users shall be able to share ideas as an article.(1.1.1.1.4.)
