@@ -64,35 +64,22 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 Didem Aksoy is a basic user. She wants to see another user's portfolio. <br>
 
 1. Didem enters to the website and signs up.  <br>
-![1](https://user-images.githubusercontent.com/9327203/53701026-e2127900-3e09-11e9-8d17-cca8bccc60a8.png)
+![1](https://user-images.githubusercontent.com/9327203/54841506-7cb2f900-4ce0-11e9-9abe-47c7235321df.png)
 <br>
 <br>
 
-2. Main page displays on the screen. In the main page, <br>
-    * on the left, there are tabular trading equipments. Optionally, those may not be seen on screen by clicking the navigation button.
-    * on the top-right, there are symbols which refer notification, credit cards, settings, user profile respectively.
-    * in the middle, there are some posts about followed equipments/users/news etc. and a button to see more posts and a search box. <br>
-Initially, Didem wants to go Bill Rashford's profile so she writes it to the search box and goes to the Bill Rashford's profile. <br>
-![2](https://user-images.githubusercontent.com/9327203/53701027-e343a600-3e09-11e9-82e8-b224d2c288ca.png)
+2. Main page displays on the screen. Initially, Didem wants to go Bill Rashford's profile so she writes it to the search box and goes to the Bill Rashford's profile. <br>
+![2](https://user-images.githubusercontent.com/9327203/54841520-7f155300-4ce0-11e9-9b87-d332f21ad844.png)
 <br>
 <br>
 
-3. Bill Rashford's profile page is private, so just the picture of him can be seen without follow. Didem clicked to the follow button to see his profile. <br>
-![3](https://user-images.githubusercontent.com/9327203/53701029-e50d6980-3e09-11e9-9b14-e43bc5475936.png)
+3. When she goes to his page, she sees the portfolio shared new. Didem clicks to the see more details button to check portfolio. <br>
+![3](https://user-images.githubusercontent.com/9327203/54841524-80df1680-4ce0-11e9-956a-56e21e7d61cf.png)
 <br>
 <br>
 
-4. Bill Rashford's profile page displays on the screen. In the profile page, <br>
-    * on the top left, there is Bill Rashford's profile picture. 
-    * on the top-right, there are Portfolio, Follow and Create Alarm buttons. 
-    * in the middle, there is Bill Rashford's Prediction Success Rate. 
-    * on the bottom, there is Bill Rashford's last investments. <br>
-Didem clicked the Portfolio link. <br>
-![4](https://user-images.githubusercontent.com/9327203/53701030-e8a0f080-3e09-11e9-8944-a05cddc69e4c.png)
+4. Portfolio page is on the screen. She inspects the portfolio and its comments. Then she decides to leave a comment also.
+![4](https://user-images.githubusercontent.com/9327203/54842404-e3d1ad00-4ce2-11e9-9c17-410312b8a120.png)
 <br>
 <br>
 
-5. On the portfolio page there are portfolios created by Bill Rashford. <br>
-![5](https://user-images.githubusercontent.com/9327203/53701031-ea6ab400-3e09-11e9-95a2-233a2bea1514.png)
-<br>
-<br>
