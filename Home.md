@@ -1,19 +1,13 @@
 ### :house: [__Home__](https://github.com/bounswe/bounswe2019group7/wiki) 
+Welcome to our wiki page!
+## About
+ We are Group 7 of CMPE 352 course at Bogazici University. We are trying to build a traders platform. You can find more information about our project at [project description](https://github.com/bounswe/bounswe2019group7/blob/master/Project%20Description/CMPE352_Spring20182019_TradersPlatform.pdf).  Also you can crawl through our wiki page to find out more about our project.
+
+
+![](http://i64.tinypic.com/qxovx3.jpg)
 
 #
-### 💻 Project
-* [Requirements](https://github.com/bounswe/bounswe2019group7/wiki/Requirements)
-* [Questions to the Customers](https://github.com/bounswe/bounswe2019group7/wiki/Questions)
-* [Personas and User Stories](https://github.com/bounswe/bounswe2019group7/wiki/Personas-and-User-Stories)
-* [Mockups](https://github.com/bounswe/bounswe2019group7/wiki/Mockups)
-* [Use Case Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Use-Case-Diagram)
-* [Class Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Class-Diagram)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2019group7/wiki/Sequence-Diagrams)
-
-
-
-#
-### :man_office_worker: Group Members
+### :man_office_worker:  Our Members
 *   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
 *   [Alican Şafak Özdek](https://github.com/bounswe/bounswe2019group7/wiki/Alican-%C5%9Eafak-%C3%96zdek)
 *   [Alihan Çelikcan](https://github.com/bounswe/bounswe2019group7/wiki/Alihan-%C3%87elikcan)
@@ -26,21 +20,9 @@
 *   [Merve İlik](https://github.com/bounswe/bounswe2019group7/wiki/Merve-%C4%B0lik)
 
 #
-### :mag: Research
-* [Favourite Repos](https://github.com/bounswe/bounswe2019group7/wiki/Favourite-Repos)
-* [GitHub Tutorial](https://github.com/bounswe/bounswe2019group7/wiki/GitHub-Tutorial)
-* [W3C Web Annotation Protocol/Data Model](https://github.com/bounswe/bounswe2019group7/wiki/W3C-Web-Annotation-Protocol-and-Data-Model)
-* [Effort Estimation](https://github.com/bounswe/bounswe2019group7/wiki/Effort-Estimation)
-* [Tracking Issues and Review Mechanism](https://github.com/bounswe/bounswe2019group7/wiki/Tracking-Issues-and-Review-Mechanism)
-* [Suggestions for Development](https://github.com/bounswe/bounswe2019group7/wiki/Suggestions-For-Development)
-
-#
 ### :memo: Meeting Notes
 * [Meeting #1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
 * [Meeting #2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
 * [Meeting #3 - 26.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%233)
 * [Meeting #4 - 05.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%234)
 * [Meeting #5 - 12.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%235)
-
-#
-* [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
