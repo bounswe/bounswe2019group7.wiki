@@ -1,2 +1,2 @@
 # Use Case Diagram of Traders Platform
-![Traders Platform Use Case Diagram](https://ibb.co/VNGjF5q)
+![Traders Platform Use Case Diagram](http://i65.tinypic.com/21mrlu9.jpg)
