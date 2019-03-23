@@ -1,7 +1,7 @@
 ### :house: [__Home__](https://github.com/bounswe/bounswe2019group7/wiki) 
 Welcome to our wiki page!
 ## About
- We are Group 7 of CMPE 352 course at Bogazici University. We are trying to build a traders platform. You can find more information about our project at [project description](https://github.com/bounswe/bounswe2019group7/blob/master/Project%20Description/CMPE352_Spring20182019_TradersPlatform.pdf).  Also you can crawl through the wiki to examine things that we have done.
+ We are Group 7 of CMPE 352 course at Bogazici University. We are trying to build a traders platform. You can find more information about our project at [project description](https://github.com/bounswe/bounswe2019group7/blob/master/Project%20Description/CMPE352_Spring20182019_TradersPlatform.pdf).  Also you can crawl through the wiki to examine things that we have done so far.
 
 
 ![](http://i64.tinypic.com/qxovx3.jpg)
