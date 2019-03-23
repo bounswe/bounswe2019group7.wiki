@@ -40,7 +40,7 @@
 
 ## Follow a User (Trader)
 
-![Sequence Diagram Follow A User (1)](https://user-images.githubusercontent.com/37846781/54495195-beaff980-48f2-11e9-9693-009ad6a00a61.jpeg)
+![Sequence Diagram Follow A User (1)](http://i64.tinypic.com/34gomdj.jpg)
 
 ## Make a profile public to private
 
