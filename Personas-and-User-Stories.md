@@ -63,9 +63,9 @@ Kemal searchs an application in order to satisfy his wishes. He finds our applic
 # Didem Aksoy - A new graduated student
 ### Preconditions
 * She didn't signed up the platform. It is the first time of entering.
-* She was using Web Browser when she registered.
 * She was curious about cryptocurrencies.
 * She heard the some users' success in the platform from her friend.
+* She was using Web Browser when she registered.
 ### User Story
 As a new graduated student, Didem is curious about cryptocurrencies. She has just learned the platform from social media phenomena who have knowledge about this new trending exchange tool. She is seeking for a role model. Thus, she hears Bill Rashford and his successful experience. She signs up to the website and checks his portfolios.  
 ### Demographics
