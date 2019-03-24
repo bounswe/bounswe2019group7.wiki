@@ -10,19 +10,5 @@
     * You will predict like you have all of the trading equipments in infinite amount.
 6. **What are the necessary informations for signing in?**
     *  All users must provide their name, surname, e-mail address, and location. Trading Users must also provide their IBAN and TR Identity Number.
-7. **What are the contents of user profile?**
-    * Not asked.
-8. **What can a user comment about?**
+7. **What can a user comment about?**
     * Trading equipments and articles.
-9. **Will there be a feed for events?**
-    * Not asked. 
-10. **Will the users able to send message to other users?**
-    * Not asked.
-11. **Where will be the articles displayed? (user profile, follower feed ??)**
-    * Not asked.
-12. **How are we expected to make predictions about user success and equipments?**
-    * Not asked.
-13. **Can you explain functionalities of equipments more clearly?**
-    * Not asked.
-14. **How many significance levels shall we use?**
-    * Not asked.
