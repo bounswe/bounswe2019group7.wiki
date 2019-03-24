@@ -36,7 +36,7 @@
 
 ## Predict on a Trading Equipment (System)
 
-![Prediction on a Trading Equipment](https://user-images.githubusercontent.com/32928991/54877791-a2e9ad80-4e34-11e9-8e01-4f6256f786ec.png)
+![Prediction on a Trading Equipment](https://user-images.githubusercontent.com/32928991/54877848-4f2b9400-4e35-11e9-91ba-acb63fd448a7.png)
 
 ## Follow a User (Trader)
 
