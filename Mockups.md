@@ -1,6 +1,6 @@
 # Story #1
 
-`Mahmut Eryaman is a trader. He wants to invest in Trader Platform. <br>`
+Mahmut Eryaman is a trader. He wants to invest in Trader Platform. <br>
 ***
 
 
