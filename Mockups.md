@@ -5,7 +5,7 @@
 
 
 1. Mahmut enters to the website and log in.  <br>
-![1](https://user-images.githubusercontent.com/32442072/53592784-0bcc6580-3ba8-11e9-90af-5c36a5de9dfd.PNG)
+![1](https://user-images.githubusercontent.com/9327203/54880084-fd453700-4e51-11e9-98b9-dce53def760c.png)
 <br>
 <br>
 
@@ -64,22 +64,22 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 Didem Aksoy is a basic user. She wants to see another user's portfolio. <br>
 
 1. Didem enters to the website and signs up.  <br>
-![1](https://user-images.githubusercontent.com/9327203/54841506-7cb2f900-4ce0-11e9-9abe-47c7235321df.png)
+![1](https://user-images.githubusercontent.com/9327203/54880364-0552a600-4e55-11e9-8b8a-e700ed9fb4cb.png)
 <br>
 <br>
 
 2. Main page displays on the screen. Initially, Didem wants to go Bill Rashford's profile so she writes it to the search box and goes to the Bill Rashford's profile. <br>
-![2](https://user-images.githubusercontent.com/9327203/54841520-7f155300-4ce0-11e9-9b87-d332f21ad844.png)
+![2](https://user-images.githubusercontent.com/9327203/54880366-071c6980-4e55-11e9-9627-c34857f0f53e.png)
 <br>
 <br>
 
 3. When she goes to his page, she sees the portfolio shared new. Didem clicks to the see more details button to check portfolio. <br>
-![3](https://user-images.githubusercontent.com/9327203/54841524-80df1680-4ce0-11e9-956a-56e21e7d61cf.png)
+![3](https://user-images.githubusercontent.com/9327203/54880368-084d9680-4e55-11e9-8573-1a5c8fedf6d5.png)
 <br>
 <br>
 
-4. Portfolio page is on the screen. She inspects the portfolio and its comments. Then she decides to leave a comment also.
-![4](https://user-images.githubusercontent.com/9327203/54842404-e3d1ad00-4ce2-11e9-9c17-410312b8a120.png)
+4. Portfolio page is on the screen. She inspects the portfolio and its comments. Then she decides to leave a comment also.<br>
+![4](https://user-images.githubusercontent.com/9327203/54880369-097ec380-4e55-11e9-984c-8525e3ecbc82.png)
 <br>
 <br>
 
