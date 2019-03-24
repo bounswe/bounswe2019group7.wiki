@@ -1,4 +1,9 @@
 # Mahmut Eryaman - A Building Contractor
+### Preconditions
+* Mahmut is in seeking a investment platform.
+* He didn't signed up the platform. It is the first time of entering.
+* He wants to invest on dollars.
+* He uses Web Browser while he search an investment platform.
 ### User Scenario
 Mahmut Eryaman is a passionate building contractor who funds great building projects every year. Since he has lots of money, he wants to protect the value of his money by investing the true trading equipments. When he was researching for a proper trading platform, he saw traders.com then he becomes very excited. Then, he immediately sign up to the platform for investing to the true eqipments periodically and become a succesful trader. Also, he started to read articles about the trading equipments and global economics so he becomes wiser and wiser. Now, he wants began to gaining money from the dealing spread using traders.com.
 ### User Story
@@ -24,6 +29,11 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 
 # Kemal – A Student
 ![kemal](https://user-images.githubusercontent.com/44062527/53662690-9bd7e100-3c74-11e9-8b11-d24534a40336.png)
+### Preconditions
+* Kemal is in seeking a platform to track last events and currencies. 
+* He didn't signed up the platform. It is the first time of entering.
+* He don't want to register to anywhere.
+* He used his phone when he was seeking.
 ### User Scenario
 Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionally, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
 ### User Story
@@ -50,8 +60,12 @@ Kemal searchs an application in order to satisfy his wishes. He finds our applic
 - Users shall be able to comment about trading equipments and articles. (1.1.1.1.5.)
 - The application shall have a mobile (Android) version.(2.3.1.)
 
-
 # Didem Aksoy - A new graduated student
+### Preconditions
+* She didn't signed up the platform. It is the first time of entering.
+* She was using Web Browser when she registered.
+* She was curious about cryptocurrencies.
+* She heard the some users' success in the platform from her friend.
 ### User Story
 As a new graduated student, Didem is curious about cryptocurrencies. She has just learned the platform from social media phenomena who have knowledge about this new trending exchange tool. She is seeking for a role model. Thus, she hears Bill Rashford and his successful experience. She signs up to the website and checks his portfolios.  
 ### Demographics
