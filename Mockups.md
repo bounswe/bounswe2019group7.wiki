@@ -30,7 +30,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 # Story #2
 
-` As a student, I can track currencies, stocks and commodities. Also, I can learn traders' opinions regularly by this app. I can have idea about investment on this usable website for after the my graduation`
+As a student, I can track currencies, stocks and commodities. Also, I can learn traders' opinions regularly by this app. I can have idea about investment on this usable website for after the my graduation
 ***
 
 1. Kemal opens our application and because he wants to explore the new app he continues as a guest.
@@ -62,7 +62,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 # Story #3
 
 Didem Aksoy is a basic user. She wants to see another user's portfolio. <br>
-
+***
 1. Didem enters to the website and signs up.  <br>
 ![1](https://user-images.githubusercontent.com/9327203/54880364-0552a600-4e55-11e9-8b8a-e700ed9fb4cb.png)
 <br>
