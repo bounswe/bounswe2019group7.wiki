@@ -1,6 +1,6 @@
 ## Sign up (Guest User, by using Google account)
 
-![SignUp](https://user-images.githubusercontent.com/32497010/54881642-9aa46900-4e5a-11e9-9e2a-b55a0f78cf02.png)
+![Blank Diagram](https://user-images.githubusercontent.com/32497010/54886174-f50eeb00-4e95-11e9-9f10-1338c0814756.png)
 
 ## Login (Trader, by using email and password)
 
