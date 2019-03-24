@@ -1,4 +1,6 @@
 # Mahmut Eryaman - A Building Contractor
+![hqdefault](https://user-images.githubusercontent.com/32442072/54887029-6acb8480-4e9f-11e9-8585-778cf1220915.jpg)
+
 ### Preconditions
 * Mahmut has been already a user of the platform. He signed up 2 years ago.
 * He has been tracking currencies and stocks these days to invest.
