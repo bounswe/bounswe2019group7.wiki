@@ -32,11 +32,11 @@
 
 ## Invest to a Trading Equipment (Trader, Gold)
 
-![invest - Basic Sequence Diagram (1)](https://user-images.githubusercontent.com/37846781/54495193-ba83dc00-48f2-11e9-9a92-12de04ed43f0.jpeg)
+![invest - Basic Sequence Diagram (1)](https://user-images.githubusercontent.com/32928991/54877817-fbb94600-4e34-11e9-94c1-002542e0348c.png)
 
 ## Predict on a Trading Equipment (System)
 
-![Prediction on a Trading Equipment](https://user-images.githubusercontent.com/37846781/54495194-bce63600-48f2-11e9-9599-9de68ba367dc.jpeg)
+![Prediction on a Trading Equipment](https://user-images.githubusercontent.com/32928991/54877791-a2e9ad80-4e34-11e9-8e01-4f6256f786ec.png)
 
 ## Follow a User (Trader)
 
