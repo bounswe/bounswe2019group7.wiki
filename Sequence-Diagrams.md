@@ -28,7 +28,7 @@
 
 ## Transaction from Bank to User (System to Trader)
 
-![Transaction Sequence Diagram](https://user-images.githubusercontent.com/37846781/54495192-b8ba1880-48f2-11e9-8d2d-5d21f846dd73.png)
+![Transaction Sequence Diagram-2](https://user-images.githubusercontent.com/37846781/54886225-ce9d7f80-4e96-11e9-8b6b-5a5c10e9fb49.png)
 
 ## Invest to a Trading Equipment (Trader, Gold)
 
