@@ -62,6 +62,7 @@ Kemal searchs an application in order to satisfy his wishes. He finds our applic
 - The application shall have a mobile (Android) version.(2.3.1.)
 
 # Didem Aksoy - A new graduated student
+![image](https://user-images.githubusercontent.com/9327203/54900300-c61f6600-4ee3-11e9-9a8f-624a23b6601c.png)
 ### Preconditions
 * She didn't signed up the platform. It is the first time of entering.
 * She was curious about cryptocurrencies.
