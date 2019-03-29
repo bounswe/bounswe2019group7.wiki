@@ -48,7 +48,7 @@ _Location:_ CMPE Lounge
 ## Tasks
 | Task No| Task | Person | Deadline | 
 | :---: | :---: | :---: | :---: | 
-| 1 | Feedback review |    | 01.04.2019 @ 9.00 |
+| 1 | Feedback review |  Alican Şafak Özdek  | 01.04.2019 @ 9.00 |
 | 2 | Fix mock-ups with private user | Nazım Berke Metin, Alihan Çelikcan  | 01.04.2019 @ 9.00 | 
 | 3 | Class diagram will be fixed | Ahmet Emir Kocaağa, Alperen Bağ, Seyfi Kutay Kılıç, Esra Yılmaz  | 01.04.2019 @ 9.00 |
 | 4 | Update Login ve Sign-in sequence diagrams | Nazım Berke Metin, Kemal Duru | 01.04.2019 @ 9.00 | 
