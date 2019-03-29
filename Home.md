@@ -26,4 +26,4 @@ Welcome to our wiki page!
 * [Meeting #3 - 26.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%233)
 * [Meeting #4 - 05.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%234)
 * [Meeting #5 - 12.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%235)
-* [Meeting #5 - 12.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%236)
+* [Meeting #6 - 12.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%236)
