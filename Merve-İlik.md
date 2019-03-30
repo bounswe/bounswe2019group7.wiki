@@ -1,5 +1,5 @@
 ## About Me
-Hi, I am Merve. I am a junior computer engineering student in Bogazici university. 
+Hi, I am Merve. I am a junior computer engineering student at Bogazici university. 
 
 ### Contact
 * [Github](https://github.com/merveilik)
