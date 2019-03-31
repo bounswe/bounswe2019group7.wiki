@@ -10,8 +10,7 @@
   *  [Use Case Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Use-Case-Diagram)
   *  [Class Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Class-Diagram)
   *  [Sequence Diagrams](https://github.com/bounswe/bounswe2019group7/wiki/Sequence-Diagrams)
-
-
+* [Milestone Report 1](https://github.com/bounswe/bounswe2019group7/blob/master/CMPE-352-GROUP-7-Milestone-.pdf)
 
 #
 ### :man_office_worker: Group Members
