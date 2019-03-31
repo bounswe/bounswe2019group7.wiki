@@ -1,6 +1,6 @@
 ## Sign up (Guest User, by using Google account)
 
-![Blank Diagram](https://user-images.githubusercontent.com/32497010/54886174-f50eeb00-4e95-11e9-9f10-1338c0814756.png)
+![1](https://user-images.githubusercontent.com/32497010/55290197-c7b3c700-53d8-11e9-9333-2fd0fda2d6e7.png)
 
 ## Login (Trader, by using email and password)
 
@@ -8,7 +8,7 @@
 
 ## Search a Trading Equipment (Guest, Trade Indicies)
 
-![Search](https://user-images.githubusercontent.com/32497010/54881659-bb6cbe80-4e5a-11e9-8092-df067ac28f63.png)
+![search](https://user-images.githubusercontent.com/32497010/55290205-e5812c00-53d8-11e9-83f3-40373f5af5ee.png)
 
 ## Create Comment to Article (Basic User)
 
@@ -16,7 +16,8 @@
 
 ## Remove Equipment from Portfolio (Trader)
 
-![Portfolio](https://user-images.githubusercontent.com/32497010/54881674-d2abac00-4e5a-11e9-851b-6f1c283f131b.png)
+![portfolio](https://user-images.githubusercontent.com/32497010/55290209-f3cf4800-53d8-11e9-9c01-828967fe53e1.png)
+
 
 ## Add Equipment to Portfolio (Basic User)
 
