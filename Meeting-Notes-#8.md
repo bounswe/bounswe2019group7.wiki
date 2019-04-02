@@ -43,13 +43,9 @@ _Location:_ BM A5
 
 | Task No| Task | Person | Deadline | 
 | :---: | :---: | :---: | :---: | 
-| 1 | Tags for the issues will be determined | Seyfi Kutay Kılıç <br> Esra Yılmaz <br> Merve İlik <br> Nazım Berke Metin <br> Kemal Duru | 15.02.2019 @ 23:59 |
-| 2 | README file will be edited | Muhammed Emir Gökdemir| 15.02.2019 @ 23:59 | 
-| 3 | Meeting report will be posted on GitHub | Alperen Bağ | 15.02.2019 @ 23:59 |
-| 4 | Slack page will be created | Alihan Çelikcan | 15.02.2019 @ 23:59 | 
-| 5 | Research about Wiki pages will be made | Alican Şafak Özdek | 15.02.2019 @ 23.59 |  
-| 6 | Meeting Coordinator for next week | Alican Şafak Özdek | 15.02.2019 @ 23.59 |
-| 7 | Action issues will be created. These action issues include tasks assigned to members | Ahmet Emir Kocaağa | 15.02.2019 @ 23.59 | 
-| 8 | Research about Git version control system will be made | Everyone | 15.02.2019 @ 23.59 | 
-| 9 | Favorite Git repos will be determined and introduced briefly | Everyone | 15.02.2019 @ 23:59 | 
-| 10 | Personal space will be created on wiki | Everyone | 15.02.2019 @ 23:59 | 
+| 1 | Review of the Project Plan | Ahmet Emir Kocaağa <br> Kutay Kılıç | 07.03.2019 @ 23:59 |
+| 2 | Detection of Duration and Resourse Names of Mockups | Esra Yılmaz| 06.03.2019 @ 23:59 | 
+| 3 |  Detection of Duration and Resourse Names of Persona, User Scenarios and Sequence Diagram| Merve İlik | 06.03.2019 @ 23:59 |
+| 4 | Detection of Duration and Resourse Names of Documentation, Guidelines and Requirements | Muhammed Emir Gökdemir | 06.03.2019 @ 23:59 | 
+| 5 | Research about API and detection of Duration and Resource Names | Alican Şafak Özdek <br> Alperen Bağ | 06.03.2019 @ 23.59 |  
+| 6 | Meeting Coordinator for next week | Kemal Duru | 09.03.2019 @ 23.59 |
