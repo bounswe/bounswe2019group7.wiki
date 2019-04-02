@@ -1,5 +1,5 @@
 ## Meeting Details
-_Time:_ 02/03/2019 - 19.30
+_Time:_ 02/04/2019 - 19.30
 
 _Location:_ BM A5
 
@@ -43,9 +43,9 @@ _Location:_ BM A5
 
 | Task No| Task | Person | Deadline | 
 | :---: | :---: | :---: | :---: | 
-| 1 | Review of the Project Plan | Ahmet Emir Kocaağa <br> Kutay Kılıç | 07.03.2019 @ 23:59 |
-| 2 | Detection of Duration and Resourse Names of Mockups | Esra Yılmaz| 06.03.2019 @ 23:59 | 
-| 3 |  Detection of Duration and Resourse Names of Persona, User Scenarios and Sequence Diagram| Merve İlik | 06.03.2019 @ 23:59 |
-| 4 | Detection of Duration and Resourse Names of Documentation, Guidelines and Requirements | Muhammed Emir Gökdemir | 06.03.2019 @ 23:59 | 
-| 5 | Research about API and detection of Duration and Resource Names | Alican Şafak Özdek <br> Alperen Bağ | 06.03.2019 @ 23.59 |  
-| 6 | Meeting Coordinator for next week | Kemal Duru | 09.03.2019 @ 23.59 |
+| 1 | Review of the Project Plan | Ahmet Emir Kocaağa <br> Kutay Kılıç | 07.04.2019 @ 23:59 |
+| 2 | Detection of Duration and Resourse Names of Mockups | Esra Yılmaz| 06.04.2019 @ 23:59 | 
+| 3 |  Detection of Duration and Resourse Names of Persona, User Scenarios and Sequence Diagram| Merve İlik | 06.04.2019 @ 23:59 |
+| 4 | Detection of Duration and Resourse Names of Documentation, Guidelines and Requirements | Muhammed Emir Gökdemir | 06.04.2019 @ 23:59 | 
+| 5 | Research about API and detection of Duration and Resource Names | Alican Şafak Özdek <br> Alperen Bağ | 06.04.2019 @ 23.59 |  
+| 6 | Meeting Coordinator for next week | Kemal Duru | 09.04.2019 @ 23.59 |
