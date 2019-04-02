@@ -43,6 +43,8 @@
 * [Meeting #5 - 12.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%235)
 * [Meeting #6 - 22.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%236)
 * [Meeting #7 - 26.03.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%237)
+* [Meeting #8 - 02.04.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%238)
+
 
 #
 * [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
