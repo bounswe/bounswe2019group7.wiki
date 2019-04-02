@@ -64,4 +64,5 @@ Location: CMPE Lounge
 | 6 | Work done by group | Alperen Bağ | 30.03.2019 @ 23.59 |
 | 7 | Introduction | Kemal Duru | 30.03.2019 @ 23.59 |
 | 8 | Evaluation of the status of deliverables and their impact on plan| Emir Gökdemir, Alihan Çelikcan | 30.03.2019 @ 23.59 |
-| 9 | All the deliverables will be merged into one milestone document| Kutay Kılıç | 30.03.2019 @ 23.59|
+| 9 | Project Management | Ahmet Emir Kocaağa | 30.03.2019 @ 23.59 |
+| 10 | All the deliverables will be merged into one milestone document| Kutay Kılıç | 30.03.2019 @ 23.59|
