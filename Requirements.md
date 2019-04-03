@@ -5,7 +5,7 @@
 * **Economic Event:** Events having impact on trading equipments. (e.g., Meetings of the Central Bank of the Republic of Turkey or a speech of the president of Federal Reserve Bank of New York.)
 * **My Investments:** The section which users be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
 * **Prediction Success Rate:** The success rate of the predictions made by users on trading equipment's values which can be seen in the user profile.
-* **Portfolio:** A range of investments held by a user.
+* **Portfolio:** A portfolio is a grouping of financial assets such as stocks, bonds, commodities, currencies etc.
 * **Profile:** The page which contains user information such as personal information, prediction success rate and portfolios.
 * **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
 * **Profit/Loss Section:** The section provided by the system for all users to view profit/loss value of their investments.
