@@ -1,5 +1,5 @@
 ## Meeting Details
-_Time:_ 02/04/2019 - 19.30
+_Time:_ 02/04/2019 - 17.00
 
 _Location:_ BM A5
 
