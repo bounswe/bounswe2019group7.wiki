@@ -28,7 +28,7 @@ _Location:_ CMPE Lounge
 ## Discussed Topics
 1. Review of previous work.
 2. Mock-up fix.
-3. Feedbacks to asignment 4.
+3. Feedbacks to assignment 4.
 4. Use case and class diagrams.
 5. Sequence diagrams.
 6. Home page design.
