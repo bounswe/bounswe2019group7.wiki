@@ -30,7 +30,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 
 # Story #2
 
-As a student, I can track currencies, stocks and commodities. Also, I can learn traders' opinions regularly by this app. I can have idea about investment on this usable website for after the my graduation
+As a student, I can track currencies, stocks and commodities. Also, I can learn traders' opinions regularly by this app. I can get ideas about investments thanks to this usable application for after my graduation.
 ***
 
 1. Kemal opens our application and because he wants to explore the new app he continues as a guest.
