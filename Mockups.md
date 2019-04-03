@@ -1,4 +1,4 @@
-# Story #1
+# The Fall of the Lira (Story #1)
 
 Mahmut Eryaman is a trader. He wants to invest in Trader Platform. <br>
 ***
@@ -28,7 +28,7 @@ Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
 5. When he clicked the 'Invest' button, the platform redirects him to the main page and there is an alert for notifying the accomplishment of the investment operation.<br>
 ![5](https://user-images.githubusercontent.com/32442072/54280330-4078ed80-45a8-11e9-9c72-9df1ceaf6251.PNG)
 
-# Story #2
+# Bitcoin is the Best (Story #2)
 
 As a student, I can track currencies, stocks and commodities. Also, I can learn traders' opinions regularly by this app. I can get ideas about investments thanks to this usable application for after my graduation.
 ***
@@ -59,7 +59,7 @@ As a student, I can track currencies, stocks and commodities. Also, I can learn 
 <br>_Comment section of the article is not seen because of the length of the article. Guest users can see the comments made by trading and basic users._
 
 
-# Story #3
+# Bill Rashford's Portfolio (Story #3)
 
 Didem Aksoy is a basic user. She wants to see another user's portfolio. <br>
 ***
@@ -82,4 +82,3 @@ Didem Aksoy is a basic user. She wants to see another user's portfolio. <br>
 ![4](https://user-images.githubusercontent.com/9327203/54880369-097ec380-4e55-11e9-984c-8525e3ecbc82.png)
 <br>
 <br>
-
