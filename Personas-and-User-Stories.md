@@ -6,7 +6,7 @@
 * He has been tracking currencies and stocks these days to invest.
 * He uses Web Browser while he invests online.
 ### User Scenario
-Mahmut Eryaman is a passionate building contractor who funds great building projects every year. Since he has lots of money, he wants to protect the value of his money by investing the true trading equipments. When he was researching for a proper trading platform, he saw traders.com then he becomes very excited. Then, he immediately sign up to the platform for investing to the true equipments periodically and become a succesful trader. Also, he started to read articles about the trading equipments and global economics so he becomes wiser and wiser. Now, he wants began to gaining money from the dealing spread using traders.com.
+Mahmut Eryaman is a passionate building contractor who funds great building projects every year. Since he has lots of money, he wants to protect the value of his money by investing the true trading equipments. When he was researching for a proper trading platform, he saw traders.com then he becomes very excited. Then, he immediately signs up to the platform for investing to the true equipments periodically and become a succesful trader. Also, he started to read articles about the trading equipments and global economics so he becomes wiser and wiser. Now, he wants to begin to gain money from the dealing spread using traders.com.
 ### User Story
 As a trader, he can buy and sell currencies and stocks very frequently so that he can gain money from the dealing spread. Also, he can follow the successful traders and make comments to their posts. Furthermore, he can follow specific trading equipments and set alarms for them so that he miss nothing.
 ### Demographics
@@ -38,7 +38,7 @@ As a trader, he can buy and sell currencies and stocks very frequently so that h
 ### User Scenario
 Kemal wants to track currencies, stocks and commodities. Also, he wishes to know the successful traders' acts. Then he searches by a searching engine in his phone. He finds the website. This website meets his wishes. Additionally, he finds comments of traders about events and articles written by traders. By these ways, he knows the ideas of people who are closely related trading and he easily tracks economic movements. Therefore, Kemal would be happy.
 ### User Story
-Kemal searchs an application in order to satisfy his wishes. He finds our application in a search engine then opens our application. Because he wants to explore the new app he continues as a guest. In the homepage, daily progress of some selected markets like popular stocks, currencies and commodities can be seen. Kemal opens the menu by clicking the menu bar. In the menu, there are many sections including events,articles and various trading equipments. Since Kemal is curious about economic news, he chooses "Events" section. In the "Events" section, Kemal reads some of the major economic events and news of the day. Kemal is deeply interested in blockchain and he wants to improve his knowledge on this subject. Especially he is curious about the future of cryptocurrencies. So he goes cryptocurrencies page and examine the cryptocurrencies' weekly states. After then, he goes to "Articles" section and discovers some articles that is written by expert investors. Kemal chooses an article about his interests, he likes and enjoys it!
+Kemal searches an application in order to satisfy his wishes. He finds our application in a search engine then opens our application. Because he wants to explore the new app he continues as a guest. In the homepage, daily progress of some selected markets like popular stocks, currencies and commodities can be seen. Kemal opens the menu by clicking the menu bar. In the menu, there are many sections including events,articles and various trading equipments. Since Kemal is curious about economic news, he chooses "Events" section. In the "Events" section, Kemal reads some of the major economic events and news of the day. Kemal is deeply interested in blockchain and he wants to improve his knowledge on this subject. Especially he is curious about the future of cryptocurrencies. So he goes cryptocurrencies page and examine the cryptocurrencies' weekly states. After then, he goes to "Articles" section and discovers some articles that is written by expert investors. Kemal chooses an article about his interests, he likes and enjoys it!
 ### Demographics
 - Bogazici University MIS Senior Student
 - Loves economics
@@ -66,7 +66,7 @@ Kemal searchs an application in order to satisfy his wishes. He finds our applic
 ### Preconditions
 * She didn't signed up the platform. It is the first time of entering.
 * She was curious about cryptocurrencies.
-* She heard the some users' success in the platform from her friend.
+* She heard some users' success in the platform from her friend.
 * She was using Web Browser when she registered.
 ### User Story
 As a new graduated student, Didem is curious about cryptocurrencies. She has just learned the platform from social media phenomena who have knowledge about this new trending exchange tool. She is seeking for a role model. Thus, she hears Bill Rashford and his successful experience. She signs up to the website and checks his portfolios.  
