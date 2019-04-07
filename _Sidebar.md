@@ -11,7 +11,7 @@
   *  [Class Diagram](https://github.com/bounswe/bounswe2019group7/wiki/Class-Diagram)
   *  [Sequence Diagrams](https://github.com/bounswe/bounswe2019group7/wiki/Sequence-Diagrams)
 * [Milestone Report 1](https://github.com/bounswe/bounswe2019group7/blob/master/deliverables/M1-Group7.pdf)
-* [Project Plan](https://github.com/bounswe/bounswe2019group7/wiki/_new)
+* [Project Plan](https://github.com/bounswe/bounswe2019group7/wiki/Project-Plan)
 #
 ### :man_office_worker: Group Members
 *   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
