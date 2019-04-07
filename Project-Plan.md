@@ -1,0 +1,1 @@
+Click here to view our [projet plan](https://github.com/bounswe/bounswe2019group7/blob/master/Project%20Plan.pdf).
