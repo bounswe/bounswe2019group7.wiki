@@ -32,4 +32,5 @@ Welcome to our wiki page!
 * [Meeting #9 - 16.04.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%239)
 * [Meeting #10 - 23.04.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2310)
 * [Meeting #11 - 30.04.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2311)
+* [Meeting #12 - 07.05.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2312)
 
