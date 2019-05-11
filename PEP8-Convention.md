@@ -1,4 +1,4 @@
-We used PEP8 namely Python Enhancement Proposal convention throughout our API development process in order to increase  the readability and consistency of our Python code. I summarized some of the important rules of PEP8 which we specifically follow.
+We used PEP8 namely Python Enhancement Proposal convention throughout our API development process in order to increase  the readability and consistency of our Python code. This is a summarized version of some of the important rules of PEP8 which we specifically follow.
 
 # Naming Styles
 
