@@ -33,6 +33,7 @@
 * [Effort Estimation](https://github.com/bounswe/bounswe2019group7/wiki/Effort-Estimation)
 * [Tracking Issues and Review Mechanism](https://github.com/bounswe/bounswe2019group7/wiki/Tracking-Issues-and-Review-Mechanism)
 * [Suggestions For Development](https://github.com/bounswe/bounswe2019group7/wiki/Suggestions-For-Development)
+* [PEP8 Convention](https://github.com/bounswe/bounswe2019group7/wiki/PEP8-Convention)
 
 #
 ### :memo: Meeting Notes
