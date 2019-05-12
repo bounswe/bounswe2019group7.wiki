@@ -1,1 +1,1 @@
-Click here to view our [project plan](https://github.com/bounswe/bounswe2019group7/blob/master/Project%20Plan.pdf).
+Click here to view our [project plan](https://github.com/bounswe/bounswe2019group7/files/3170250/EyeTrade.Project.Plan.pdf).
