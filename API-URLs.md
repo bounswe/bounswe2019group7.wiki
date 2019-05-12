@@ -34,3 +34,8 @@ It will retrieve the articles which contain the given keyword in it's title.
 7. **Retrieve the Articles which Contain the Given Keyword in Content** <br>
 GET request to http://52.87.206.237:8000/articles/getbykeywordsincontent/keyword <br>
 It will retrieve the articles which contain the given keyword in it's content.
+
+## Currency
+1. **Retrieve All Events**<br>
+http://52.87.206.237:8000/events/<br>
+Get request to events url. It will return all upcoming events in our target webpage. 
