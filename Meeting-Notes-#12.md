@@ -51,7 +51,7 @@ _Location:_ BM A5
 | 5 | Evaluation of Status of Deliverables| Alihan Çelikcan| 11.05.2019 @ 23:59 |
 | 6 | Work Done by Each Member | Everyone | 11.05.2019 @ 23:59 |  
 | 7 | Project plan | Emir Gökdemir | 11.05.2019 @ 23:59 |
-| 8 | Tools| Alperen Bağ <br> Alican Şafak Özdek| 11.05.2019 @ 23:59 |
+| 8 | Tools| Ahmet Emir Kocaağa <br> Alican Şafak Özdek| 11.05.2019 @ 23:59 |
 | 9 | API URL individual parts | Everyone | 11.05.2019 @ 23:59 |  
 | 10 | API URL converging | Alperen Bağ| 11.05.2019 @ 23:59 |  
 
