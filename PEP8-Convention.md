@@ -11,7 +11,7 @@ We used PEP8 namely Python Enhancement Proposal convention throughout our API de
 
 # Indentation & line-length 
 * Always use 4 spaces for indentation (don’t use tabs)
-* Maximum line length is 72 characters especially for the comments
+* Maximum line length is 120 characters especially for the comments
 
 # Whitespace & Newlines
 * 2 blank lines should be used before top-level function and class definitions.
