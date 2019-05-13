@@ -35,7 +35,12 @@ It will retrieve the articles which contain the given keyword in it's title.
 GET request to http://52.87.206.237:8000/articles/getbykeywordsincontent/keyword <br>
 It will retrieve the articles which contain the given keyword in it's content.
 
+## Subscribe
+1. **Add an email address to email list.**<br>
+http://52.87.206.237:8000/mail/<br>
+POST request can be sent from following url using Subscribe button, valid emails will be added to email list at mailchimp. It requires CSRF verification to protect your application from cross-site request forgery(CSRF) attacks. So the request should be sent through from website page. <br>
+
 ## Event
 1. **Retrieve All Events**<br>
 http://52.87.206.237/#/events<br>
-Get request to events url. It will return all upcoming events in our target webpage. 
+Get request to events url. It will return all upcoming events from target web page. 
