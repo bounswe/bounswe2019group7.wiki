@@ -42,5 +42,5 @@ POST request can be sent from following url using Subscribe button, valid emails
 
 ## Event
 1. **Retrieve All Events**<br>
-http://52.87.206.237:8000/events<br>
+http://52.87.206.237/events<br>
 Get request to events url. It will return all upcoming events from target web page. 
