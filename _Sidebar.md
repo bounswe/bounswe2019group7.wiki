@@ -13,7 +13,7 @@
 * [Milestone Report 1](https://github.com/bounswe/bounswe2019group7/blob/master/deliverables/M1-Group7.pdf)
 * [Project Plan](https://github.com/bounswe/bounswe2019group7/wiki/Project-Plan)
 * API Project
-  *  [API Documentation](https://github.com/bounswe/bounswe2019group7/wiki/API-URLs)
+  *  [API Documentation](https://github.com/bounswe/bounswe2019group7/wiki/TradeEye-API)
 
 #
 ### :man_office_worker: Group Members
