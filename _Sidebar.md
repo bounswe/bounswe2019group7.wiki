@@ -21,7 +21,7 @@
 *   [Alican Şafak Özdek](https://github.com/bounswe/bounswe2019group7/wiki/Alican-%C5%9Eafak-%C3%96zdek)
 *   [Alihan Çelikcan](https://github.com/bounswe/bounswe2019group7/wiki/Alihan-%C3%87elikcan)
 *   [Alperen Bağ](https://github.com/bounswe/bounswe2019group7/wiki/Alperen-Ba%C4%9F)
-*   [Anıl Can Kara]()
+*   [Anıl Can Kara](https://github.com/bounswe/bounswe2019group7/wiki/An%C4%B1l-Can-Kara)
 *   [Berke Metin](https://github.com/bounswe/bounswe2019group7/wiki/Berke-Metin)
 *   [Emir Gökdemir](https://github.com/bounswe/bounswe2019group7/wiki/Emir-G%C3%B6kdemir)
 *   [Esra Yılmaz](https://github.com/bounswe/bounswe2019group7/wiki/Esra-Y%C4%B1lmaz)
