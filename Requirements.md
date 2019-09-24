@@ -1,19 +1,19 @@
 # GLOSSARY 
 * **All Users:** It can be a basic user or a trading user.
-* **Annotation:** A term refer to documentation and comments that may be found on code logic.
+* **Annotation:** A term referring to documentation and comments that may be found on code logic.
 * **Basic Users:** A person who is registered and able to access the basic functionalities of the platform.
 * **Economic Event:** Events having impact on trading equipments. (e.g., Meetings of the Central Bank of the Republic of Turkey or a speech of the president of Federal Reserve Bank of New York.)
-* **My Investments:** The section which users be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+* **My Investments:** The section in which users are able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
 * **Prediction Success Rate:** The success rate of the predictions made by users on trading equipment's values which can be seen in the user profile.
-* **Portfolio:** A portfolio is a grouping of financial assets such as stocks, bonds, commodities, currencies etc.
+* **Portfolio:** A grouping of financial assets such as stocks, bonds, commodities, currencies etc.
 * **Profile:** The page which contains user information such as personal information, prediction success rate and portfolios.
 * **Profit/Loss:** Amount whether the user lose or gain in any trading equipment.
 * **Profit/Loss Section:** The section provided by the system for all users to view profit/loss value of their investments.
-* **Recommendation System:** It recommends articles or trading equipment to the users based on their histories.
-* **Semantic Search:** It tries to find semantically similar users and trading equipment based on the context information provided in the semantic tags.
+* **Recommendation System:** It recommends articles or trading equipments to the users based on their histories.
+* **Semantic Search:** It tries to find semantically similar users and trading equipments based on the context information provided in the semantic tags.
 * **Traders Platform:**  Lets people follow and trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. 
 * **Trading Equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, cryptocurrencies etc.
-* **Trading Users (Registered Users):**  A person who is registered and addition to basic user trading users should be able to invest in any trading equipment. 
+* **Trading Users (Registered Users):**  A person who is registered and, in addition to basic user, is able to invest in any trading equipment. 
 
 ***
 
@@ -31,10 +31,10 @@
   *  **1.1.1.1.5.** All users shall be able to comment about trading equipments and articles.
   *  **1.1.1.1.6.** All users shall be able to follow the values related to any trading equipment that is available.
   *  **1.1.1.1.7.** The followers of a user and the followed users by that user shall be seen on the profile of that user.
-  *  **1.1.1.1.8.** A private user profile shall be seen only by it’s followers.
+  *  **1.1.1.1.8.** A private user profile shall be seen only by its followers.
 
   **1.1.1.2. Only Trading Users**
-  * **1.1.1.2.1.** Trading Users shall have a “My Investments” section.
+  * **1.1.1.2.1.** Trading users shall have a “My Investments” section.
   * **1.1.1.2.2.** Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
   * **1.1.1.2.3.** Trading users shall have different success rates for each trading equipment on which they made prediction.
 
@@ -48,8 +48,8 @@
 ### 1.1.2. Authentication
 		
    **1.1.2.1. Sign Up**
-   * **1.1.2.1.1.** Basic Users shall provide their name, surname, e-mail address, and location (by specifying it on Google Maps).
-   * **1.1.2.1.2.** Trading Users shall provide their name, surname, e-mail address, location (by specifying it on Google Maps), IBAN and TR Identity Number.
+   * **1.1.2.1.1.** Basic users shall provide their name, surname, e-mail address, and location (by specifying it on Google Maps).
+   * **1.1.2.1.2.** Trading users shall provide their name, surname, e-mail address, location (by specifying it on Google Maps), IBAN and TR Identity Number.
    * **1.1.2.1.3.** Users should be able to use Google account to retrieve necessary information for signing up.
    * **1.1.2.1.4.** All users shall choose a password.(see 2.1.2)
 
@@ -69,7 +69,7 @@
 ### 1.1.4. Portfolio
    * **1.1.4.1.**  Basic users and trading users shall be able to rename their portfolio.
    * **1.1.4.2.**  Basic users and trading users shall be able to add any trading equipment to their portfolio.
-   * **1.1.4.3.**  Basic users and trading users shall be able to share their portfolio in their profile page and follow other users' shared portfolio.
+   * **1.1.4.3.**  Basic users and trading users shall be able to share their portfolio in their profile page and follow other users' shared portfolios.
 
 ### 1.1.5. Profit/Loss Section
    * **1.1.5.1.** Profit/Loss section shall be private to user.
@@ -87,7 +87,7 @@
    * **1.2.2.1.** Each trading equipment shall be available for the prediction.
 
 ### 1.2.3. Searching
-   * **1.2.3.1.** The application shall support location-based search 
+   * **1.2.3.1.** The application shall support location-based search. 
    * **1.2.3.2.** The application shall allow semantic search.
    * **1.2.3.3.** Searching process shall consider all the information available in user profiles and trading equipment.
 
@@ -114,7 +114,7 @@
 ## 2.1. Security and Privacy
    * **2.1.1.** E-mails for registration shall be valid and unique for each user.
    * **2.1.2.** Passwords shall be 8 characters long at least and contain at least one uppercase letter, one lower case letter and a digit.
-   * **2.1.3.** All passwords shall be encrypted using [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and stored on database.
+   * **2.1.3.** All passwords shall be encrypted using [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and stored in the database.
    * **2.1.4.** Data of the users shall be protected according to Law on the Protection of Personal Data.
 
 ## 2.2. Performance
@@ -133,5 +133,7 @@ W3C Web Annotation Protocol.
 
 
 ## 2.5. Database 
-   * **2.5.1.** System shall store user information, trade equipments, follower relations, portfolios, user histories and user preferences on database.
+   * **2.5.1.** System shall store user information, trade equipments, follower relations, portfolios, user histories and user preferences in the database.
    * **2.5.2.** Information in the database shall be able to be updated.
+   * **2.5.3.** Database structure shall be as efficient as possible, avoiding unnecessary tables and duplicate columns.
+
