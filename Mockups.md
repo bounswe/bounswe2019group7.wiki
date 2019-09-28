@@ -21,7 +21,7 @@ Initially, Mahmut wants to invest on gold because there is a decrease in its val
 
 4. On the **Currencies >> USD** page, there are some charts about USD/TRY like 'USD/TRY Overview'. At the bottom part, there is an investment section for this equipment. When Mahmut enters the quantity of US Dollars to buy, he automatically get the quantity of Turkish Liras in return.<br>
 Mahmut enters the quantity of USD and he clicked the 'Invest' button.<br>
-![4](https://user-images.githubusercontent.com/32442072/53592816-1a1a8180-3ba8-11e9-97ce-a6b6d8b782a5.PNG)
+![4](https://user-images.githubusercontent.com/32442072/65818072-af512780-e216-11e9-85f2-788cdb93198c.PNG)
 <br>
 <br>
 
