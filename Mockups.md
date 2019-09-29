@@ -47,7 +47,7 @@ As a student, I can track currencies, stocks and commodities. Also, I can learn 
 
 4. In the **"Events"** section, Kemal reads some of the major economic events and news of the day.
 
-![Set City](https://user-images.githubusercontent.com/32497010/54477396-1164b500-4810-11e9-9e34-59132ad9c50d.png)
+![mock_new](https://user-images.githubusercontent.com/32497010/65839276-f83ad600-e313-11e9-9806-81a2984339fd.png)
 
 5. Kemal is deeply interested in blockchain and he wants to improve his knowledge on this subject. Especially he is curious about the future of cryptocurrencies. So he goes to **"Articles"** section and discovers some articles that is written by expert investors. 
 
