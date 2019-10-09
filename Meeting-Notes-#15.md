@@ -40,7 +40,7 @@ _Location:_ BM B3
 
 | Task No| Task | Person | Deadline | 
 | :---: | :---: | :---: | :---: | 
-| 1 | Creation the initial Spring application  | Seyfi Kutay Kılıç | 10.10.2019 @ 12:00 |
+| 1 | Creation of the initial Spring application  | Seyfi Kutay Kılıç | 10.10.2019 @ 12:00 |
 | 2 | Creation and deployment of a PostgreSQL database | Seyfi Kutay Kılıç | 10.10.2019 @ 12:00 |
 | 3 | Development of fundamental model classes and database tables | Seyfi Kutay Kılıç | 10.10.2019 @ 12:00 |
 | 4 | Development of authentication feature of the backend application | Seyfi Kutay Kılıç <br> Emir Gökdemir <br> Oğuzhan Kırlar <br> Mehmet Hakan Kurtoğlu | 11.10.2019 @ 12.00 |
