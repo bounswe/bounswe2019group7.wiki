@@ -1,5 +1,5 @@
 ## About Me 
-Hi, there! My name is Alican Şafak ÖZDEK. I am a junior computer engineering student at Bogazici University. 
+Hi, there! My name is Alican Şafak ÖZDEK. I am a senior computer engineering student at Bogazici University. 
 
 **Areas of interest:** Deep Neural Networks, Cloud Computing, Parallel Processing
 
