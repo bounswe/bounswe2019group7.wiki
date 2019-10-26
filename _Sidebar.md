@@ -57,5 +57,6 @@
 * [Meeting #14 - 01.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2314)
 * [Meeting #15 - 08.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2315)
 * [Meeting #16 - 15.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2316)
+* [Meeting #17 - 26.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2317)
 #
 * [Communication Plan](https://github.com/bounswe/bounswe2019group7/wiki/Communication-Plan)
