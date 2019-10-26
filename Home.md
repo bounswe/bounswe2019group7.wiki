@@ -21,6 +21,7 @@ Welcome to our wiki page!
 *   [Merve İlik](https://github.com/bounswe/bounswe2019group7/wiki/Merve-%C4%B0lik)
 
 #
+#
 ### :memo: Meeting Notes
 * [Meeting #1 - 12.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%231)
 * [Meeting #2 - 19.02.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%232)
@@ -37,4 +38,5 @@ Welcome to our wiki page!
 * [Meeting #13 - 24.09.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2313)
 * [Meeting #14 - 01.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2314)
 * [Meeting #15 - 08.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2315)
-
+* [Meeting #16 - 15.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2316)
+* [Meeting #17 - 26.10.2019](https://github.com/bounswe/bounswe2019group7/wiki/Meeting-Notes-%2317)
