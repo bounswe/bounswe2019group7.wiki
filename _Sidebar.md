@@ -18,17 +18,19 @@
 * [Milestone 1 / 27.10.2019](https://github.com/bounswe/bounswe2019group7/blob/master/Milestone%201.pdf)
 #
 ### :man_office_worker: Group Members
-*   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
+*   [Oğuzhan Kırlar]
 *   [Alican Şafak Özdek](https://github.com/bounswe/bounswe2019group7/wiki/Alican-%C5%9Eafak-%C3%96zdek)
 *   [Alihan Çelikcan](https://github.com/bounswe/bounswe2019group7/wiki/Alihan-%C3%87elikcan)
-*   [Alperen Bağ](https://github.com/bounswe/bounswe2019group7/wiki/Alperen-Ba%C4%9F)
+*   [Mehmet Hakan Kurtoğlu]
 *   [Anıl Can Kara](https://github.com/bounswe/bounswe2019group7/wiki/An%C4%B1l-Can-Kara)
-*   [Berke Metin](https://github.com/bounswe/bounswe2019group7/wiki/Berke-Metin)
 *   [Emir Gökdemir](https://github.com/bounswe/bounswe2019group7/wiki/Emir-G%C3%B6kdemir)
 *   [Esra Yılmaz](https://github.com/bounswe/bounswe2019group7/wiki/Esra-Y%C4%B1lmaz)
 *   [Kemal Duru](https://github.com/bounswe/bounswe2019group7/wiki/Kemal-Duru)
 *   [Kutay Kılıç](https://github.com/bounswe/bounswe2019group7/wiki/Kutay-K%C4%B1l%C4%B1%C3%A7)
 *   [Merve İlik](https://github.com/bounswe/bounswe2019group7/wiki/Merve-%C4%B0lik)
+*   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
+*   [Alperen Bağ](https://github.com/bounswe/bounswe2019group7/wiki/Alperen-Ba%C4%9F)
+*   [Berke Metin](https://github.com/bounswe/bounswe2019group7/wiki/Berke-Metin)
 
 #
 ### :mag: Research
