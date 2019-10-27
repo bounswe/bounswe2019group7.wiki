@@ -14,7 +14,8 @@
 * [Project Plan](https://github.com/bounswe/bounswe2019group7/wiki/Project-Plan)
 * API Project
   *  [API Documentation](https://github.com/bounswe/bounswe2019group7/wiki/TradeEye-API)
-*[Milestone 1 / 27.10.2019](https://github.com/bounswe/bounswe2019group7/blob/master/Milestone%201.pdf)
+
+* [Milestone 1 / 27.10.2019](https://github.com/bounswe/bounswe2019group7/blob/master/Milestone%201.pdf)
 #
 ### :man_office_worker: Group Members
 *   [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2019group7/wiki/Ahmet-Emir-Kocaa%C4%9Fa)
