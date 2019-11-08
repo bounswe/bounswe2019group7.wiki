@@ -49,4 +49,4 @@ _Location:_ BM B3
 | 6 | Implementation of related pages for events| Frontend&Android| 10.11.2019 @ 23:59 |
 | 7 | (Optional) Articles functionality will be implemented | Kutay Kılıç <br> M.Emir Gökdemir <br> Hakan Kurtoğlu | 10.11.2019 @ 23:59 |
 | 8 | Implementation of related pages for articles.| Frontend&Android| 10.11.2019 @ 23:59 |
-| 9 | Meeting report will written.| Kemal Duru| 10.11.2019 @ 23:59 |
+| 9 | Meeting report will be written.| Kemal Duru| 10.11.2019 @ 23:59 |
