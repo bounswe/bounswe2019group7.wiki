@@ -18,7 +18,7 @@
 * [Milestone 1 / 27.10.2019](https://github.com/bounswe/bounswe2019group7/blob/master/Milestone%201.pdf)
 #
 ### :man_office_worker: Group Members
-*   [Oğuzhan Kırlar]
+*   [Oğuzhan Kırlar](https://github.com/Oguzhan09)
 *   [Alican Şafak Özdek](https://github.com/bounswe/bounswe2019group7/wiki/Alican-%C5%9Eafak-%C3%96zdek)
 *   [Alihan Çelikcan](https://github.com/bounswe/bounswe2019group7/wiki/Alihan-%C3%87elikcan)
 *   [Mehmet Hakan Kurtoğlu]
